@@ -1,0 +1,153 @@
+automation_status: pending
+category: ''
+expected_result: Sort & Filters popup should open with all filter sections displayed.
+id: ACL_TC_005
+module: auditor_clauses_sort_&_filters
+preconditions: 1. User must have access to Auditor module.2. Clauses page should be
+  accessible.
+priority: medium
+steps:
+- Navigate to Auditor > Clauses.2. Click the 'Sort & Filters' button.
+tags: []
+title: Test case ACL_TC_005
+---
+automation_status: pending
+category: ''
+expected_result: All filter values and buttons should be visible and properly aligned.
+id: ACL_TC_006
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Open Sort & Filters.
+- Verify Compliance Framework and Status sections.
+tags: []
+title: Test case ACL_TC_006
+---
+automation_status: pending
+category: ''
+expected_result: Only records matching the selected framework should be displayed.
+id: ACL_TC_007
+module: auditor_clauses_sort_&_filters
+preconditions: Clause records should exist for different frameworks.
+priority: medium
+steps:
+- Select a framework.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_007
+---
+automation_status: pending
+category: ''
+expected_result: Records should be filtered based on selected status.
+id: ACL_TC_008
+module: auditor_clauses_sort_&_filters
+preconditions: Clause records with different statuses should exist.
+priority: medium
+steps:
+- Select a status.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_008
+---
+automation_status: pending
+category: ''
+expected_result: Records satisfying all selected filters should be displayed.
+id: ACL_TC_009
+module: auditor_clauses_sort_&_filters
+preconditions: Different frameworks and statuses should exist.
+priority: medium
+steps:
+- Select framework and status.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_009
+---
+automation_status: pending
+category: ''
+expected_result: Records matching any selected values should be displayed.
+id: ACL_TC_010
+module: auditor_clauses_sort_&_filters
+preconditions: Multiple filter values should be available.
+priority: medium
+steps:
+- Select multiple statuses/frameworks.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_010
+---
+automation_status: pending
+category: ''
+expected_result: Filtered records should be displayed successfully.
+id: ACL_TC_011
+module: auditor_clauses_sort_&_filters
+preconditions: At least one filter should be selected.
+priority: medium
+steps:
+- Select filter values.
+- Click Apply button.
+tags: []
+title: Test case ACL_TC_011
+---
+automation_status: pending
+category: ''
+expected_result: Apply button should display the count of selected filters.
+id: ACL_TC_012
+module: auditor_clauses_sort_&_filters
+preconditions: One or more filters should be selected.
+priority: medium
+steps:
+- Select filter values.
+- Observe Apply button.
+tags: []
+title: Test case ACL_TC_012
+---
+automation_status: pending
+category: ''
+expected_result: All selected filters should be cleared and default records should
+  be displayed.
+id: ACL_TC_013
+module: auditor_clauses_sort_&_filters
+preconditions: Filters should already be applied.
+priority: medium
+steps:
+- Click Reset button.
+tags: []
+title: Test case ACL_TC_013
+---
+automation_status: pending
+category: ''
+expected_result: System should display "No Records Found" or equivalent message.
+id: ACL_TC_014
+module: auditor_clauses_sort_&_filters
+preconditions: Records should exist.
+priority: medium
+steps:
+- Apply filter combinations with no matching data.
+tags: []
+title: Test case ACL_TC_014
+---
+automation_status: pending
+category: ''
+expected_result: Sections should expand and collapse properly.
+id: ACL_TC_015
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Expand and collapse filter sections.
+tags: []
+title: Test case ACL_TC_015
+---
+automation_status: pending
+category: ''
+expected_result: Sort & Filters popup should close successfully.
+id: ACL_TC_016
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Click Close icon.
+tags: []
+title: Test case ACL_TC_016
+---

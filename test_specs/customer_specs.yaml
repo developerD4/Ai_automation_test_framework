@@ -1,0 +1,556 @@
+automation_status: pending
+category: ''
+expected_result: Customer List page loads
+id: CUST_ADD_001
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer module
+tags: []
+title: Test case CUST_ADD_001
+---
+automation_status: pending
+category: ''
+expected_result: “No Customer Added” shown
+id: CUST_ADD_002
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Open Customer List
+tags: []
+title: Test case CUST_ADD_002
+---
+automation_status: pending
+category: ''
+expected_result: Add Customer form opens
+id: CUST_ADD_003
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+tags: []
+title: Test case CUST_ADD_003
+---
+automation_status: pending
+category: ''
+expected_result: System should allow entry up to the maximum limit (30 characters).
+  When the limit is exceeded, system should display a validation message “Value cannot
+  exceed 30 characters.” and restrict further input.
+id: CUST_ADD_004
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter 31 character in the Customer Name field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_004
+---
+automation_status: pending
+category: ''
+expected_result: Error message shown "This field is required"
+id: CUST_ADD_005
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Leave name blank → Save
+tags: []
+title: Test case CUST_ADD_005
+---
+automation_status: pending
+category: ''
+expected_result: System should allow entry up to the maximum limit (30 characters).
+  When the limit is exceeded, system should display a validation message “Value cannot
+  exceed 30 characters.” and restrict further input.
+id: CUST_ADD_006
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter exactly 30 characters in the Customer Name field
+- Attempt to enter more than 30 characters
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_006
+---
+automation_status: pending
+category: ''
+expected_result: System should accept the GST value
+id: CUST_ADD_007
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid GST
+tags: []
+title: Test case CUST_ADD_007
+---
+automation_status: pending
+category: ''
+expected_result: System should validate GST number format as per standard (15-character
+  GSTIN). Invalid GST formats should be rejected with an appropriate validation message
+  and record should not be saved. Sample format(27ABCDE1234F1Z1)
+id: CUST_ADD_008
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter an invalid GST number in GST / Tax ID field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_008
+---
+automation_status: pending
+category: ''
+expected_result: System should validate uniqueness of GST / Tax ID. Duplicate GST
+  values should be rejected with an appropriate validation message and the record
+  should not be saved.
+id: CUST_ADD_009
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer List
+- Click Add Customer
+- Enter an existing GST / Tax ID in the GST field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_009
+---
+automation_status: pending
+category: ''
+expected_result: System should validate the minimum length requirement for the GST/TAX  field.
+  If minimum length is greater than 1, system should display a validation message
+  and prevent saving the record.
+id: CUST_ADD_010
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter a single character in the GST/TAX  field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_010
+---
+automation_status: pending
+category: ''
+expected_result: Accepted
+id: CUST_ADD_011
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter location name
+tags: []
+title: Test case CUST_ADD_011
+---
+automation_status: pending
+category: ''
+expected_result: Error message shown "This field is required"
+id: CUST_ADD_012
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Leave blank → Save
+tags: []
+title: Test case CUST_ADD_012
+---
+automation_status: pending
+category: ''
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_013
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter exactly 30 characters in Location Name
+- Attempt to enter more than 30 characters
+tags: []
+title: Test case CUST_ADD_013
+---
+automation_status: pending
+category: ''
+expected_result: System should accept valid Street Name and save the record successfully
+id: CUST_ADD_014
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter valid values in Street Name
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_014
+---
+automation_status: pending
+category: ''
+expected_result: System should restrict input or display validation message indicating
+  maximum length exceeded
+id: CUST_ADD_015
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter 255+ characters in Street Name
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_015
+---
+automation_status: pending
+category: ''
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_016
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in City Name
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_016
+---
+automation_status: pending
+category: ''
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_017
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in State field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_017
+---
+automation_status: pending
+category: ''
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_018
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in Country field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_018
+---
+automation_status: pending
+category: ''
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_019
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in Zip-Code field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_019
+---
+automation_status: pending
+category: ''
+expected_result: By default, IST selected
+id: CUST_ADD_020
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Observe Time-Zone
+tags: []
+title: Test case CUST_ADD_020
+---
+automation_status: pending
+category: ''
+expected_result: System should accept valid Latitude and Longitude fields and save
+  the record successfully
+id: CUST_ADD_021
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter valid inputs in Latitude and Longitude fields
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_021
+---
+automation_status: pending
+category: ''
+expected_result: System allows to  enter value. Accepted
+id: CUST_ADD_022
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter valid Point of Contact field
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_022
+---
+automation_status: pending
+category: ''
+expected_result: Accepted
+id: CUST_ADD_023
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter invalid Email field
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_023
+---
+automation_status: pending
+category: ''
+expected_result: System should display a validation message indicating that the entered
+  email address is invalid
+id: CUST_ADD_024
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter an invalid email address in the Email field
+- Attempt to save or move focus out of the field
+tags: []
+title: Test case CUST_ADD_024
+---
+automation_status: pending
+category: ''
+expected_result: System should accept the mobile number and allow the record to be
+  saved successfully
+id: CUST_ADD_025
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter a valid 10-digit mobile number
+- Save the form
+tags: []
+title: Test case CUST_ADD_025
+---
+automation_status: pending
+category: ''
+expected_result: System should reject alphabetic input and display a validation message
+id: CUST_ADD_026
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter alphabetic characters in Mobile Number field
+tags: []
+title: Test case CUST_ADD_026
+---
+automation_status: pending
+category: ''
+expected_result: System should accept the minimum required length and allow save
+id: CUST_ADD_027
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter a 10-digit mobile number
+tags: []
+title: Test case CUST_ADD_027
+---
+automation_status: pending
+category: ''
+expected_result: System should restrict input or display validation message indicating
+  maximum length exceeded
+id: CUST_ADD_028
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter more than 10 digits in Mobile Number field
+tags: []
+title: Test case CUST_ADD_028
+---
+automation_status: pending
+category: ''
+expected_result: System should not allow negative or special characters and should
+  display a validation message
+id: CUST_ADD_029
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter negative value or special characters in Mobile Number field
+tags: []
+title: Test case CUST_ADD_029
+---
+automation_status: pending
+category: ''
+expected_result: Mobile Number field should not display up/down spinner controls.
+  Field should allow manual numeric entry only.
+id: CUST_ADD_030
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Locate the Mobile Number input field
+- Observe the field UI
+- Click inside the Mobile Number field
+tags: []
+title: Test case CUST_ADD_030
+---
+automation_status: pending
+category: ''
+expected_result: System should allow the user to add more than one location
+id: CUST_ADD_031
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Add 2+ locations
+tags: []
+title: Test case CUST_ADD_031
+---
+automation_status: pending
+category: ''
+expected_result: Customer details should be saved successfully and the user should
+  be redirected to the Customer list page
+id: CUST_ADD_032
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid customer data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_032
+---
+automation_status: pending
+category: ''
+expected_result: Customer details should be saved successfully and a new empty Customer
+  form should be displayed
+id: CUST_ADD_033
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid customer data
+- Click Save & Add New
+tags: []
+title: Test case CUST_ADD_033
+---
+automation_status: pending
+category: ''
+expected_result: Entered data should be discarded and the user should be navigated
+  back to the previous page
+id: CUST_ADD_034
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Cancel
+tags: []
+title: Test case CUST_ADD_034
+---
+automation_status: pending
+category: ''
+expected_result: Sections should expand and collapse smoothly without any UI issues
+id: CUST_ADD_035
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Expand and collapse form sections
+tags: []
+title: Test case CUST_ADD_035
+---
+automation_status: pending
+category: ''
+expected_result: Mandatory fields should be marked with an asterisk (*)
+id: CUST_ADD_036
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Observe mandatory field labels
+tags: []
+title: Test case CUST_ADD_036
+---
+automation_status: pending
+category: ''
+expected_result: Saved customer record should be visible in the list
+id: CUST_ADD_037
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer list view
+tags: []
+title: Test case CUST_ADD_037
+---
+automation_status: pending
+category: ''
+expected_result: Import dialog should open allowing the user to upload an Excel file
+id: CUST_ADD_038
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Import Excel button
+tags: []
+title: Test case CUST_ADD_038
+---
+automation_status: pending
+category: ''
+expected_result: System should reject the file upload and display an appropriate error
+  message
+id: CUST_ADD_039
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Upload an unsupported file format
+tags: []
+title: Test case CUST_ADD_039
+---

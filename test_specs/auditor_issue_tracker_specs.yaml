@@ -1,0 +1,324 @@
+automation_status: pending
+category: ''
+expected_result: Issue summary cards and issue list should be displayed successfully
+id: AUI_TC_001
+module: auditor_issue_tracker
+preconditions: User has access to Auditor module
+priority: medium
+steps:
+- Navigate to Audit → Issue Tracker
+tags: []
+title: Test case AUI_TC_001
+---
+automation_status: pending
+category: ''
+expected_result: All columns should be visible and aligned properly
+id: AUI_TC_002
+module: auditor_issue_tracker
+preconditions: Issue records exist
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_002
+---
+automation_status: pending
+category: ''
+expected_result: Matching issues should be displayed
+id: AUI_TC_003
+module: auditor_issue_tracker
+preconditions: Issues exist
+priority: medium
+steps:
+- Search using Issue ID or Description
+tags: []
+title: Test case AUI_TC_003
+---
+automation_status: pending
+category: ''
+expected_result: Raise Issue popup should open successfully
+id: AUI_TC_004
+module: auditor_issue_tracker
+preconditions: User has permission
+priority: medium
+steps:
+- Click Raise Issue button
+tags: []
+title: Test case AUI_TC_004
+---
+automation_status: pending
+category: ''
+expected_result: Raise Issue button should be in disable state
+id: AUI_TC_005
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Leave required fields empty and submit
+tags: []
+title: Test case AUI_TC_005
+---
+automation_status: pending
+category: ''
+expected_result: Issue should be created successfully
+id: AUI_TC_006
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Fill all mandatory fields and submit
+tags: []
+title: Test case AUI_TC_006
+---
+automation_status: pending
+category: ''
+expected_result: System should restrict input or display validation message
+id: AUI_TC_007
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Enter more than allowed characters
+tags: []
+title: Test case AUI_TC_007
+---
+automation_status: pending
+category: ''
+expected_result: File should be uploaded successfully
+id: AUI_TC_008
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Upload supported document
+tags: []
+title: Test case AUI_TC_008
+---
+automation_status: pending
+category: ''
+expected_result: Appropriate validation message should be displayed
+id: AUI_TC_009
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Upload unsupported or oversized file
+tags: []
+title: Test case AUI_TC_009
+---
+automation_status: pending
+category: ''
+expected_result: Status change popup should open
+id: AUI_TC_010
+module: auditor_issue_tracker
+preconditions: Existing issue available
+priority: medium
+steps:
+- Change status from dropdown
+tags: []
+title: Test case AUI_TC_010
+---
+automation_status: pending
+category: ''
+expected_result: Validation should be displayed
+id: AUI_TC_011
+module: auditor_issue_tracker
+preconditions: Status popup is open
+priority: medium
+steps:
+- Change status without uploading file
+tags: []
+title: Test case AUI_TC_011
+---
+automation_status: pending
+category: ''
+expected_result: System should restrict input or display validation message
+id: AUI_TC_012
+module: auditor_issue_tracker
+preconditions: Status popup is open
+priority: medium
+steps:
+- Enter remarks exceeding limit
+tags: []
+title: Test case AUI_TC_012
+---
+automation_status: pending
+category: ''
+expected_result: Status should be updated successfully
+id: AUI_TC_013
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Update status and save
+tags: []
+title: Test case AUI_TC_013
+---
+automation_status: pending
+category: ''
+expected_result: Status should be updated successfully
+id: AUI_TC_014
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Update status and save
+tags: []
+title: Test case AUI_TC_014
+---
+automation_status: pending
+category: ''
+expected_result: Status should be updated successfully
+id: AUI_TC_015
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Update status and save
+tags: []
+title: Test case AUI_TC_015
+---
+automation_status: pending
+category: ''
+expected_result: Summary cards should display updated counts
+id: AUI_TC_016
+module: auditor_issue_tracker
+preconditions: Status update completed
+priority: medium
+steps:
+- Refresh Issue Tracker page
+tags: []
+title: Test case AUI_TC_016
+---
+automation_status: pending
+category: ''
+expected_result: Add Corrective Action popup should open
+id: AUI_TC_017
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Click action menu
+tags: []
+title: Test case AUI_TC_017
+---
+automation_status: pending
+category: ''
+expected_result: Save button should in disable state
+id: AUI_TC_018
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Submit without required values
+tags: []
+title: Test case AUI_TC_018
+---
+automation_status: pending
+category: ''
+expected_result: Selected owner should be displayed successfully
+id: AUI_TC_019
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Select owner
+tags: []
+title: Test case AUI_TC_019
+---
+automation_status: pending
+category: ''
+expected_result: File should upload successfully
+id: AUI_TC_020
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Upload document
+tags: []
+title: Test case AUI_TC_020
+---
+automation_status: pending
+category: ''
+expected_result: Validation should be displayed
+id: AUI_TC_021
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Enter more than allowed characters
+tags: []
+title: Test case AUI_TC_021
+---
+automation_status: pending
+category: ''
+expected_result: Corrective action should be created successfully
+id: AUI_TC_022
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Fill required details and save
+tags: []
+title: Test case AUI_TC_022
+---
+automation_status: pending
+category: ''
+expected_result: Corrective action details popup should open
+id: AUI_TC_023
+module: auditor_issue_tracker
+preconditions: Corrective actions exist
+priority: medium
+steps:
+- Click corrective action count
+tags: []
+title: Test case AUI_TC_023
+---
+automation_status: pending
+category: ''
+expected_result: Uploaded document details should be displayed
+id: AUI_TC_024
+module: auditor_issue_tracker
+preconditions: Documents exist
+priority: medium
+steps:
+- Click supporting docs count
+tags: []
+title: Test case AUI_TC_024
+---
+automation_status: pending
+category: ''
+expected_result: Supporting document count should increase accordingly
+id: AUI_TC_025
+module: auditor_issue_tracker
+preconditions: Document uploaded successfully
+priority: medium
+steps:
+- Refresh page
+tags: []
+title: Test case AUI_TC_025
+---
+automation_status: pending
+category: ''
+expected_result: Correct user and timestamp should be displayed
+id: AUI_TC_026
+module: auditor_issue_tracker
+preconditions: Issue modifications exist
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_026
+---
+automation_status: pending
+category: ''
+expected_result: Appropriate "No Records Found" message should be displayed
+id: AUI_TC_027
+module: auditor_issue_tracker
+preconditions: No issue records available
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_027
+---

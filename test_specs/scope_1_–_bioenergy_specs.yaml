@@ -1,0 +1,240 @@
+automation_status: pending
+category: ''
+expected_result: Bioenergy section is visible
+id: SC1_BIO_01
+module: scope_1_–_bioenergy
+preconditions: User logged in, Scope 1 data exists
+priority: medium
+steps:
+- Navigate to Scope 1 → Bioenergy
+tags: []
+title: Test case SC1_BIO_01
+---
+automation_status: pending
+category: ''
+expected_result: Title displayed as “1. Bioenergy”
+id: SC1_BIO_02
+module: scope_1_–_bioenergy
+preconditions: Bioenergy section visible
+priority: medium
+steps:
+- Observe section header
+tags: []
+title: Test case SC1_BIO_02
+---
+automation_status: pending
+category: ''
+expected_result: Correct headers displayed as per design
+id: SC1_BIO_03
+module: scope_1_–_bioenergy
+preconditions: Bioenergy table loaded
+priority: medium
+steps:
+- Observe column headers
+tags: []
+title: Test case SC1_BIO_03
+---
+automation_status: pending
+category: ''
+expected_result: Facility names displayed correctly
+id: SC1_BIO_04
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Facility column
+tags: []
+title: Test case SC1_BIO_04
+---
+automation_status: pending
+category: ''
+expected_result: Correct value displayed
+id: SC1_BIO_05
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biodiesel Emission
+tags: []
+title: Test case SC1_BIO_05
+---
+automation_status: pending
+category: ''
+expected_result: Correct value displayed
+id: SC1_BIO_06
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biodiesel Emission
+tags: []
+title: Test case SC1_BIO_06
+---
+automation_status: pending
+category: ''
+expected_result: Correct value displayed
+id: SC1_BIO_07
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biodiesel Consumption
+tags: []
+title: Test case SC1_BIO_07
+---
+automation_status: pending
+category: ''
+expected_result: Correct value displayed
+id: SC1_BIO_08
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biogas Emission
+tags: []
+title: Test case SC1_BIO_08
+---
+automation_status: pending
+category: ''
+expected_result: Correct value displayed
+id: SC1_BIO_09
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biogas Consumption
+tags: []
+title: Test case SC1_BIO_09
+---
+automation_status: pending
+category: ''
+expected_result: Facility totals calculated correctly
+id: SC1_BIO_10
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Total Emissions column
+tags: []
+title: Test case SC1_BIO_10
+---
+automation_status: pending
+category: ''
+expected_result: Totals summed correctly across facilities
+id: SC1_BIO_11
+module: scope_1_–_bioenergy
+preconditions: Multiple facilities present
+priority: medium
+steps:
+- Check Total row
+tags: []
+title: Test case SC1_BIO_11
+---
+automation_status: pending
+category: ''
+expected_result: Missing values shown as “–”
+id: SC1_BIO_12
+module: scope_1_–_bioenergy
+preconditions: Partial data exists
+priority: medium
+steps:
+- Check empty fields
+tags: []
+title: Test case SC1_BIO_12
+---
+automation_status: pending
+category: ''
+expected_result: Table scrolls smoothly without layout break
+id: SC1_BIO_13
+module: scope_1_–_bioenergy
+preconditions: Table wider than screen
+priority: medium
+steps:
+- Scroll horizontally
+tags: []
+title: Test case SC1_BIO_13
+---
+automation_status: pending
+category: ''
+expected_result: Zero displayed correctly, no error
+id: SC1_BIO_15
+module: scope_1_–_bioenergy
+preconditions: Zero data exists
+priority: medium
+steps:
+- Load table
+tags: []
+title: Test case SC1_BIO_15
+---
+automation_status: pending
+category: ''
+expected_result: Values rounded as per rule
+id: SC1_BIO_18
+module: scope_1_–_bioenergy
+preconditions: Decimal data exists
+priority: medium
+steps:
+- Check emission values
+tags: []
+title: Test case SC1_BIO_18
+---
+automation_status: pending
+category: ''
+expected_result: Correct units displayed
+id: SC1_BIO_19
+module: scope_1_–_bioenergy
+preconditions: Table loaded
+priority: medium
+steps:
+- Observe column headers
+tags: []
+title: Test case SC1_BIO_19
+---
+automation_status: pending
+category: ''
+expected_result: Data remains unchanged
+id: SC1_BIO_20
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Refresh page
+tags: []
+title: Test case SC1_BIO_20
+---
+automation_status: pending
+category: ''
+expected_result: “No data available” or empty state shown
+id: SC1_BIO_21
+module: scope_1_–_bioenergy
+preconditions: No data
+priority: medium
+steps:
+- Open Bioenergy section
+tags: []
+title: Test case SC1_BIO_21
+---
+automation_status: pending
+category: ''
+expected_result: Table loads within acceptable time
+id: SC1_BIO_22
+module: scope_1_–_bioenergy
+preconditions: Normal network
+priority: medium
+steps:
+- Load Bioenergy section
+tags: []
+title: Test case SC1_BIO_22
+---
+automation_status: pending
+category: ''
+expected_result: Redirected to login page
+id: SC1_BIO_23
+module: scope_1_–_bioenergy
+preconditions: User logged out
+priority: medium
+steps:
+- Access Scope 1 URL
+tags: []
+title: Test case SC1_BIO_23
+---

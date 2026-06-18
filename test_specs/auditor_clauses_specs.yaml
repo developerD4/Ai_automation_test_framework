@@ -1,0 +1,129 @@
+automation_status: pending
+category: ''
+expected_result: Summary cards and clause list should be displayed successfully.
+id: ACL_TC_001
+module: auditor_clauses
+preconditions: 1. User must have access to Auditor module.2. Clause records should
+  exist.
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Auditor module.
+- Open the Clauses tab.
+tags: []
+title: Test case ACL_TC_001
+---
+automation_status: pending
+category: ''
+expected_result: All UI elements should be visible, aligned, and properly labeled.
+id: ACL_TC_002
+module: auditor_clauses
+preconditions: User must have access to Auditor module.
+priority: medium
+steps:
+- Navigate to Clauses tab.
+- Observe cards, search box, table columns and action buttons.
+tags: []
+title: Test case ACL_TC_002
+---
+automation_status: pending
+category: ''
+expected_result: Matching records should be displayed.
+id: ACL_TC_003
+module: auditor_clauses
+preconditions: Clause records should exist.
+priority: medium
+steps:
+- Open Clauses page.
+- Enter a valid keyword in Search box.
+- Observe filtered results.
+tags: []
+title: Test case ACL_TC_003
+---
+automation_status: pending
+category: ''
+expected_result: Records should be displayed according to selected criteria.
+id: ACL_TC_004
+module: auditor_clauses
+preconditions: Clause records should exist.
+priority: medium
+steps:
+- Click Sort & Filters.
+- Apply available filter criteria.
+- Observe results.
+tags: []
+title: Test case ACL_TC_004
+---
+automation_status: pending
+category: ''
+expected_result: All data should be displayed correctly in respective columns.
+id: ACL_TC_017
+module: auditor_clauses
+preconditions: Clause records should exist.
+priority: medium
+steps:
+- Open Clauses tab.
+- Verify Clause Title, Description, Framework, Status and Open Issues columns.
+tags: []
+title: Test case ACL_TC_017
+---
+automation_status: pending
+category: ''
+expected_result: Issue creation page or popup should open successfully.
+id: ACL_TC_018
+module: auditor_clauses
+preconditions: User must have permission to raise issues.
+priority: medium
+steps:
+- Open Clauses page.2. Click Raise Issue button for a clause.
+tags: []
+title: Test case ACL_TC_018
+---
+automation_status: pending
+category: ''
+expected_result: Corresponding issue details should be displayed.
+id: ACL_TC_019
+module: auditor_clauses
+preconditions: Clauses with issues should exist.
+priority: medium
+steps:
+- Click Open Issues count.2. Observe issue details.
+tags: []
+title: Test case ACL_TC_019
+---
+automation_status: pending
+category: ''
+expected_result: Status values should match actual clause conditions.
+id: ACL_TC_020
+module: auditor_clauses
+preconditions: Clauses with different issue states should exist.
+priority: medium
+steps:
+- Open Clauses tab.2. Verify statuses like Passed, On Hold, Gap, etc.
+tags: []
+title: Test case ACL_TC_020
+---
+automation_status: pending
+category: ''
+expected_result: System should display "No Records Found" or equivalent message.
+id: ACL_TC_021
+module: auditor_clauses
+preconditions: Clauses page should be accessible.
+priority: medium
+steps:
+- Enter invalid search text.2. Observe results.
+tags: []
+title: Test case ACL_TC_021
+---
+automation_status: pending
+category: ''
+expected_result: UI should remain responsive and properly aligned.
+id: ACL_TC_022
+module: auditor_clauses
+preconditions: Application is accessible.
+priority: medium
+steps:
+- Open Clauses page on different screen sizes.2. Verify layout.
+tags: []
+title: Test case ACL_TC_022
+---

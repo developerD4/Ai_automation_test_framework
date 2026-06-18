@@ -1,0 +1,2563 @@
+automation_status: pending
+category: required
+expected_result: The '+ Start New Audit' button must be clickable. Upon clicking,
+  the Audit creation form should be displayed to the user.
+id: AU_TC_001
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Admin' module from the navigation menu.
+- Click on the 'Manage Audit' sub-module.
+- Click the '+ Start New Audit' button.
+tags: []
+title: Test case AU_TC_001
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Audit Title'' field must accept text input.
+
+  2. The field must allow entry of up to exactly 200 characters.
+
+  3. The field must not accept or display more than 200 characters (input should be
+  restricted or truncated at 200).'
+id: AU_TC_002
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- Locate the 'Audit Title' text field.
+- Enter a valid text value.
+- Attempt to enter text exceeding 200 characters.
+tags: []
+title: Test case AU_TC_002
+---
+automation_status: pending
+category: required
+expected_result: '1. Each date field must support both manual keyboard entry and calendar
+  picker selection.
+
+  2. The selected or typed date must be displayed correctly in the field in the expected
+  format.
+
+  3. No error or validation message should appear for valid date inputs.'
+id: AU_TC_004
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- For each date field, select or manually type the date as specified in Test Data.
+- Verify the date displayed matches the input.
+tags: []
+title: Test case AU_TC_004
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Clauses Enabled in Audit'' toggle must be clickable and
+  must open a popup window.
+
+  2. Inside the popup, each clause toggle must be independently switchable ON or OFF.
+
+  3. When a clause toggle is ON, the adjacent label must display ''Yes''.
+
+  4. When a clause toggle is OFF, the adjacent label must display ''No''.
+
+  5. By default, all clause toggles must be in the ON state.
+
+  6. The ''No. of Active Clauses (x/y)'' counter must update dynamically to reflect
+  the number of clauses currently toggled ON.'
+id: AU_TC_006
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).
+
+  4. At least one Audit Framework with clauses must be available.'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- Scroll to the 'Audit Framework' section.
+- Click the 'Clauses Enabled in Audit' toggle — a popup window should appear.
+- Inside the popup, toggle individual clause toggles ON and OFF.
+- Observe the label next to each toggle and the 'No. of Active Clauses' counter.
+- Close the popup and verify overall status.
+tags: []
+title: Test case AU_TC_006
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''+ Add Auditor'' button must be clickable.
+
+  2. Upon clicking, a popup window for adding auditors must be displayed.'
+id: AU_TC_007
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- Locate the 'Auditors' section on the form.
+- Click the '+ Add Auditor' button.
+tags: []
+title: Test case AU_TC_007
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Select Auditors...'' dropdown must display a list of all
+  registered auditors upon clicking.
+
+  2. The search bar inside the dropdown must filter auditors in real time based on
+  the text entered.
+
+  3. Auditors must be selectable using individual checkboxes.
+
+  4. Clicking ''+Add'' must add all selected auditor(s) to the Auditors section on
+  the form and close the popup.
+
+  5. Clicking ''Cancel'' must close the popup without adding any auditor.'
+id: AU_TC_008
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).
+
+  4. At least one registered auditor must exist in the system.'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- Click the '+ Add Auditor' button — the popup window should open.
+- Click the 'Select Auditors...' dropdown — a list of registered auditors should appear.
+- Search for an auditor by typing in the search bar inside the dropdown.
+- Select one or more auditors using the checkboxes.
+- Click the '+Add' button to confirm the selection.
+- Verify the selected auditor(s) appear in the Auditors section.
+- Repeat steps 4–6, then click 'Cancel' to close the popup without adding.
+tags: []
+title: Test case AU_TC_008
+---
+automation_status: pending
+category: required
+expected_result: '1. The delete icon must be clickable for each auditor listed in
+  the Auditors section.
+
+  2. Clicking the delete icon must open a confirmation popup window.
+
+  3. The popup must display two options: ''Yes, Remove'' and ''Cancel''.
+
+  4. Clicking ''Yes, Remove'' must permanently remove the selected auditor from the
+  Auditors section.
+
+  5. Clicking ''Cancel'' must close the confirmation popup without making any changes
+  to the auditor list.'
+id: AU_TC_009
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The Audit creation form must be open (refer AU_TC_001).
+
+  4. At least one auditor must already be added to the Auditors section (refer AU_TC_008).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the '+ Start New Audit' button.
+- Add at least one auditor (refer AU_TC_008).
+- Click the delete icon next to an auditor in the Auditors section.
+- Verify that a confirmation popup appears with 'Yes, Remove' and 'Cancel' options.
+- Click 'Yes, Remove' and verify the auditor is removed from the list.
+- Repeat steps 5–6 for another auditor, then click 'Cancel' and verify the popup closes
+  without removing the auditor.
+tags: []
+title: Test case AU_TC_009
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Next'' button must be clickable.
+
+  2. Clicking ''Next'' must save the current form data and navigate the user to the
+  second form.
+
+  3. The ''Back'' button must be clickable on subsequent form steps.
+
+  4. Clicking ''Back'' must return the user to the previous form, with all previously
+  entered data correctly retained and displayed.'
+id: AU_TC_010
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The first Audit creation form must be fully filled (refer AU_TC_001 to AU_TC_006).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click '+ Start New Audit' and fill in all fields on the first form.
+- Click the 'Next' button.
+- Verify the second form is displayed.
+- Click the 'Back' button.
+- Verify the first form is displayed with all previously entered data intact.
+tags: []
+title: Test case AU_TC_010
+---
+automation_status: pending
+category: required
+expected_result: '1. By default, all checkboxes must be in an unchecked state.
+
+  2. Each checkbox must be independently checkable and uncheckable.
+
+  3. Only modules that have been added to the application must appear in the list.
+
+  4. Clicking ''Select All'' must check all available module checkboxes in a single
+  click.
+
+  5. Clicking ''Select All'' again must uncheck all checkboxes in a single click.'
+id: AU_TC_011
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The user must have navigated to the second form step by clicking ''Next'' (refer
+  AU_TC_010).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit > '+ Start New Audit'.
+- Click 'Next' to navigate to the second form.
+- Locate the 'Modules to be Audited' section.
+- Verify all checkboxes are unchecked by default.
+- Check one or more individual checkboxes and verify the selection is reflected.
+- Uncheck the selected checkboxes and verify they return to unchecked state.
+- Click 'Select All' button and verify all checkboxes become checked.
+- Click 'Select All' again and verify all checkboxes become unchecked.
+tags: []
+title: Test case AU_TC_011
+---
+automation_status: pending
+category: required
+expected_result: '1. By default, all ''Enable in Audit'' toggles must be in the OFF
+  (No) state.
+
+  2. Each toggle must be independently switchable between Yes (ON) and No (OFF).
+
+  3. Clicking ''Select All'' must switch all toggles to the ON state in a single click.
+
+  4. Clicking ''Select All'' again must switch all toggles to the OFF state in a single
+  click.'
+id: AU_TC_012
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. The user must have navigated to the second form step (refer AU_TC_010).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit > '+ Start New Audit'.
+- Click 'Next' to navigate to the second form.
+- Locate the 'Audit Eligible Entity / Plant' section.
+- Verify all 'Yes/No' toggles are in the OFF (No) state by default.
+- Click individual 'Yes/No' toggles to turn them ON, then OFF.
+- Click the 'Select All' button and verify all toggles switch to ON.
+- Click 'Select All' again and verify all toggles switch to OFF.
+tags: []
+title: Test case AU_TC_012
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Save Audit'' button must be clickable.
+
+  2. Upon clicking, the audit data must be saved successfully.
+
+  3. A success notification (toast/message) must be displayed, e.g. "Audit successfully
+  saved".
+
+  4. The newly saved audit must be visible in the Audit List page.'
+id: AU_TC_013
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. All required fields on both form steps must be filled (refer AU_TC_001–AU_TC_012).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit > '+ Start New Audit'.
+- Complete all fields on the first form and click 'Next'.
+- Select modules under 'Modules to be Audited'.
+- Enable entities under 'Audit Eligible Entity / Plant'.
+- Click the 'Save Audit' button.
+- Verify the success notification is displayed.
+- Navigate to the Audit List page and verify the saved audit appears.
+tags: []
+title: Test case AU_TC_013
+---
+automation_status: pending
+category: required
+expected_result: '1. The three-dots (⋮) icon under the ''Actions'' column must be
+  clickable.
+
+  2. Clicking the icon must display a dropdown menu with exactly three options: ''Launch
+  Audit'', ''Edit'', and ''Archive''.'
+id: AU_TC_014
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. At least one audit must be saved and visible on the Audit List page (refer AU_TC_013).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Locate a saved audit in the Audit List.
+- Under the 'Actions' column, click the three-dots (⋮) icon for the audit.
+- Verify the dropdown menu is displayed with the available options.
+tags: []
+title: Test case AU_TC_014
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Launch Audit'' option must be clickable.
+
+  2. Clicking ''Launch Audit'' must publish the audit to live status.
+
+  3. The audit status label on the Audit List page must change from ''Not Started''
+  to ''In Progress''.
+
+  4. The launched audit must be visible and accessible in the assigned auditor''s
+  account.'
+id: AU_TC_015
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. At least one saved audit must be in ''Not Started'' status (refer AU_TC_013).
+
+  4. At least one auditor must be assigned to the audit (refer AU_TC_008).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the three-dots (⋮) icon for the target audit.
+- Click 'Launch Audit' from the dropdown menu.
+- Verify the audit status changes on the Audit List page.
+- Log in as the assigned auditor and verify the audit appears in their account.
+tags: []
+title: Test case AU_TC_015
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Go to Dashboard'' option must be clickable.
+
+  2. Clicking ''Go to Dashboard'' must user to the Audit Dashboard page.'
+id: AU_TC_016
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. At least one saved audit must be in ''Not Started'' status (refer AU_TC_013).
+
+  4. At least one auditor must be assigned to the audit (refer AU_TC_008).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the three-dots (⋮) icon for the target audit.
+- Click 'Go to Dashboard' button
+tags: []
+title: Test case AU_TC_016
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Edit'' option must be clickable.
+
+  2. Clicking ''Edit'' must navigate the user to the Audit Edit page.
+
+  3. The Edit page must pre-populate all existing audit data correctly.
+
+  4. The user must be able to modify audit fields and save the changes successfully.'
+id: AU_TC_017
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. At least one saved audit must be visible on the Audit List page (refer AU_TC_013).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the three-dots (⋮) icon for the target audit.
+- Click 'Edit' from the dropdown menu.
+- Verify the Edit page is displayed with the existing audit data pre-populated.
+- Modify one or more fields.
+- Click 'Save' and verify the changes are reflected.
+tags: []
+title: Test case AU_TC_017
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Archive'' option must be clickable.
+
+  2. Clicking ''Archive'' must archive the selected audit.
+
+  3. The audit status label on the Audit List page must change from ''Not Started''
+  to ''Archived''.'
+id: AU_TC_018
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.
+
+  3. At least one saved audit in ''Not Started'' status must be visible on the Audit
+  List page (refer AU_TC_013).'
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Admin > Manage Audit.
+- Click the three-dots (⋮) icon for the target audit.
+- Click 'Archive' from the dropdown menu.
+- Verify the audit status label updates on the Audit List page.
+tags: []
+title: Test case AU_TC_018
+---
+automation_status: pending
+category: required
+expected_result: '1. Search bar should allow the user to enter text.
+
+  2. System should display the correcty matched results'
+id: AU_TC_019
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.'
+priority: medium
+steps:
+- Type 'testing' in Search bar
+tags: []
+title: Test case AU_TC_019
+---
+automation_status: pending
+category: required
+expected_result: '1. ''Sort&filter'' and ''Apply'' buttons should be clickable and
+  system allows user to check/uncheck.
+
+  2. System should show the Auditor List based on the filter selection
+
+  3. ''Reset'' button should be clickable and system should resets the filter'
+id: AU_TC_020
+module: admin_manage_audit
+preconditions: '1. User must have access to the Admin module.
+
+  2. User must have access to the Manage Audit sub-module.'
+priority: medium
+steps:
+- Click 'Sort&filter' button
+- Click checkboxes from Status and Auditor
+- Click 'Apply' button
+- Repeat step 1
+- Click 'Reset' button
+tags: []
+title: Test case AU_TC_020
+---
+automation_status: pending
+category: required
+expected_result: '1. Allow the user to select the required data .
+
+  2. System should display the audit based on the date selection'
+id: AL_TC_001
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Select Monthly, Quarterly, Financial Year, Calendar Year, Custom Range,
+- Frequently Used, Last 30 Days, Last 3 Months, Last 6 Months, Last 1 Year,
+- Current Financial Year, Last Financial Year, Current Quarter, Last Quarter,
+- Till Date, Clear Filter
+tags: []
+title: Test case AL_TC_001
+---
+automation_status: pending
+category: required
+expected_result: '1. Search bar should allow the user to enter text.
+
+  2. System should display the correcty matched results'
+id: AL_TC_002
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Type 'testing' in Search bar
+tags: []
+title: Test case AL_TC_002
+---
+automation_status: pending
+category: required
+expected_result: '1. Navigate to Audit module
+
+  2.  System should display the list of created audits in the Table format'
+id: AL_TC_004
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Navigate to Audit module
+tags: []
+title: Test case AL_TC_004
+---
+automation_status: pending
+category: required
+expected_result: 1. Displayed audits row should be clickable and if user clicks on
+  the audit, System should takes the user to the dashboard
+id: AL_TC_005
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Navigate to Audit module
+- Click any audit row
+tags: []
+title: Test case AL_TC_005
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Export'' button must be clickable.
+
+  2. Upon clicking, an Export popup window must be displayed to the user.'
+id: AD_TC_001
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Click the 'Export' button.
+- Verify the Export popup window is displayed.
+tags: []
+title: Test case AD_TC_001
+---
+automation_status: pending
+category: required
+expected_result: '1. The ''Include Documents'' toggle must switch between ON and OFF
+  states on each click.
+
+  2. The ''Category'' dropdown must display a list of available categories and allow
+  the user to select one.
+
+  3. The ''Date Range'' picker must allow the user to select a valid start and end
+  date.
+
+  4. The ''Assets'' dropdown must display available assets and allow single or multiple
+  selection.
+
+  5. The ''Email Recipients'' dropdown must display available recipients and allow
+  single or multiple selection.
+
+  6. Clicking ''Export'' inside the popup must trigger the export process with the
+  selected configuration and notify the user of success (e.g. via a confirmation message
+  or email dispatch).
+
+  7. Clicking ''Cancel'' must close the Export popup without performing any export
+  action.'
+id: AD_TC_002
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.
+
+  3. The Export popup must be accessible (refer AD_TC_001).
+
+  4. At least one category, asset, and email recipient must be available in the system.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row to open its details.
+- Click the 'Export' button — the Export popup window must open.
+- Click the 'Include Documents' toggle to enable it; verify it turns ON.
+- Click the toggle again to disable it; verify it turns OFF.
+- Click the 'Category' dropdown and select a category from the list.
+- Select a date range using the 'Date Range' picker.
+- Click the 'Assets' dropdown and select one or more assets.
+- Click the 'Email Recipients' dropdown and select one or more recipients.
+- Click the 'Export' button inside the popup and verify the export is triggered.
+- Repeat steps 3–4 to reopen the popup, then click 'Cancel' and verify the popup closes
+  without exporting.
+tags: []
+title: Test case AD_TC_002
+---
+automation_status: pending
+category: required
+expected_result: '1. GHG Calcumation Methodology button should be clickable and it
+  should display detailed Calculation Methodology for Scope 1,2,3
+
+  2. Export CSV button shoul be visible and clickable. If user clicks, CSV file should
+  be downloaded with all calculation methodology details'
+id: AD_TC_005
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Click GHG Calculation Methodology button.
+- Click Export CSV
+tags: []
+title: Test case AD_TC_005
+---
+automation_status: pending
+category: required
+expected_result: '1. View all link should be clickable
+
+  2. System should redirect the user to Issue tracker tab'
+id: AD_TC_006
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Under Resect Open Issues section, click "View all" link
+tags: []
+title: Test case AD_TC_006
+---
+automation_status: pending
+category: required
+expected_result: Sort & Filters popup should open with all filter sections displayed.
+id: ACL_TC_005
+module: auditor_clauses_sort_&_filters
+preconditions: 1. User must have access to Auditor module.2. Clauses page should be
+  accessible.
+priority: medium
+steps:
+- Navigate to Auditor > Clauses.2. Click the 'Sort & Filters' button.
+tags: []
+title: Test case ACL_TC_005
+---
+automation_status: pending
+category: required
+expected_result: All filter values and buttons should be visible and properly aligned.
+id: ACL_TC_006
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Open Sort & Filters.
+- Verify Compliance Framework and Status sections.
+tags: []
+title: Test case ACL_TC_006
+---
+automation_status: pending
+category: required
+expected_result: Only records matching the selected framework should be displayed.
+id: ACL_TC_007
+module: auditor_clauses_sort_&_filters
+preconditions: Clause records should exist for different frameworks.
+priority: medium
+steps:
+- Select a framework.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_007
+---
+automation_status: pending
+category: required
+expected_result: Records should be filtered based on selected status.
+id: ACL_TC_008
+module: auditor_clauses_sort_&_filters
+preconditions: Clause records with different statuses should exist.
+priority: medium
+steps:
+- Select a status.
+- Click Apply.
+tags: []
+title: Test case ACL_TC_008
+---
+automation_status: pending
+category: required
+expected_result: Filtered records should be displayed successfully.
+id: ACL_TC_011
+module: auditor_clauses_sort_&_filters
+preconditions: At least one filter should be selected.
+priority: medium
+steps:
+- Select filter values.
+- Click Apply button.
+tags: []
+title: Test case ACL_TC_011
+---
+automation_status: pending
+category: required
+expected_result: Apply button should display the count of selected filters.
+id: ACL_TC_012
+module: auditor_clauses_sort_&_filters
+preconditions: One or more filters should be selected.
+priority: medium
+steps:
+- Select filter values.
+- Observe Apply button.
+tags: []
+title: Test case ACL_TC_012
+---
+automation_status: pending
+category: required
+expected_result: All selected filters should be cleared and default records should
+  be displayed.
+id: ACL_TC_013
+module: auditor_clauses_sort_&_filters
+preconditions: Filters should already be applied.
+priority: medium
+steps:
+- Click Reset button.
+tags: []
+title: Test case ACL_TC_013
+---
+automation_status: pending
+category: required
+expected_result: System should display "No Records Found" or equivalent message.
+id: ACL_TC_014
+module: auditor_clauses_sort_&_filters
+preconditions: Records should exist.
+priority: medium
+steps:
+- Apply filter combinations with no matching data.
+tags: []
+title: Test case ACL_TC_014
+---
+automation_status: pending
+category: required
+expected_result: Sections should expand and collapse properly.
+id: ACL_TC_015
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Expand and collapse filter sections.
+tags: []
+title: Test case ACL_TC_015
+---
+automation_status: pending
+category: required
+expected_result: Sort & Filters popup should close successfully.
+id: ACL_TC_016
+module: auditor_clauses_sort_&_filters
+preconditions: Sort & Filters popup should be open.
+priority: medium
+steps:
+- Click Close icon.
+tags: []
+title: Test case ACL_TC_016
+---
+automation_status: pending
+category: required
+expected_result: Summary cards and clause list should be displayed successfully.
+id: ACL_TC_001
+module: auditor_clauses
+preconditions: 1. User must have access to Auditor module.2. Clause records should
+  exist.
+priority: medium
+steps:
+- Log in to the application.
+- Navigate to Auditor module.
+- Open the Clauses tab.
+tags: []
+title: Test case ACL_TC_001
+---
+automation_status: pending
+category: required
+expected_result: All UI elements should be visible, aligned, and properly labeled.
+id: ACL_TC_002
+module: auditor_clauses
+preconditions: User must have access to Auditor module.
+priority: medium
+steps:
+- Navigate to Clauses tab.
+- Observe cards, search box, table columns and action buttons.
+tags: []
+title: Test case ACL_TC_002
+---
+automation_status: pending
+category: required
+expected_result: Matching records should be displayed.
+id: ACL_TC_003
+module: auditor_clauses
+preconditions: Clause records should exist.
+priority: medium
+steps:
+- Open Clauses page.
+- Enter a valid keyword in Search box.
+- Observe filtered results.
+tags: []
+title: Test case ACL_TC_003
+---
+automation_status: pending
+category: required
+expected_result: All data should be displayed correctly in respective columns.
+id: ACL_TC_017
+module: auditor_clauses
+preconditions: Clause records should exist.
+priority: medium
+steps:
+- Open Clauses tab.
+- Verify Clause Title, Description, Framework, Status and Open Issues columns.
+tags: []
+title: Test case ACL_TC_017
+---
+automation_status: pending
+category: required
+expected_result: Issue creation page or popup should open successfully.
+id: ACL_TC_018
+module: auditor_clauses
+preconditions: User must have permission to raise issues.
+priority: medium
+steps:
+- Open Clauses page.2. Click Raise Issue button for a clause.
+tags: []
+title: Test case ACL_TC_018
+---
+automation_status: pending
+category: required
+expected_result: Corresponding issue details should be displayed.
+id: ACL_TC_019
+module: auditor_clauses
+preconditions: Clauses with issues should exist.
+priority: medium
+steps:
+- Click Open Issues count.2. Observe issue details.
+tags: []
+title: Test case ACL_TC_019
+---
+automation_status: pending
+category: required
+expected_result: Status values should match actual clause conditions.
+id: ACL_TC_020
+module: auditor_clauses
+preconditions: Clauses with different issue states should exist.
+priority: medium
+steps:
+- Open Clauses tab.2. Verify statuses like Passed, On Hold, Gap, etc.
+tags: []
+title: Test case ACL_TC_020
+---
+automation_status: pending
+category: required
+expected_result: System should display "No Records Found" or equivalent message.
+id: ACL_TC_021
+module: auditor_clauses
+preconditions: Clauses page should be accessible.
+priority: medium
+steps:
+- Enter invalid search text.2. Observe results.
+tags: []
+title: Test case ACL_TC_021
+---
+automation_status: pending
+category: required
+expected_result: UI should remain responsive and properly aligned.
+id: ACL_TC_022
+module: auditor_clauses
+preconditions: Application is accessible.
+priority: medium
+steps:
+- Open Clauses page on different screen sizes.2. Verify layout.
+tags: []
+title: Test case ACL_TC_022
+---
+automation_status: pending
+category: required
+expected_result: Validation messages should be displayed for mandatory fields.
+id: AUC_TC_012
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Leave required fields empty and click Raise Issue.
+tags: []
+title: Test case AUC_TC_012
+---
+automation_status: pending
+category: required
+expected_result: Issue Type, Entity/Plant and Category should be selected by default
+  and unchangable
+id: AUC_TC_013
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Issue Type, Entity/Plant and Category
+tags: []
+title: Test case AUC_TC_013
+---
+automation_status: pending
+category: required
+expected_result: Field should accept valid input and restrict values exceeding limit.
+id: AUC_TC_014
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Enter valid and invalid values.
+tags: []
+title: Test case AUC_TC_014
+---
+automation_status: pending
+category: required
+expected_result: Selected severity should be displayed successfully.
+id: AUC_TC_015
+module: auditor_coverage_raise_issue
+preconditions: Severity values exist.
+priority: medium
+steps:
+- Select severity value.
+tags: []
+title: Test case AUC_TC_015
+---
+automation_status: pending
+category: required
+expected_result: Selected owner should be displayed correctly.
+id: AUC_TC_016
+module: auditor_coverage_raise_issue
+preconditions: Owner list exists.
+priority: medium
+steps:
+- Select owner from dropdown.
+tags: []
+title: Test case AUC_TC_016
+---
+automation_status: pending
+category: required
+expected_result: Selected date should be displayed successfully.
+id: AUC_TC_017
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Select date using calendar control.
+tags: []
+title: Test case AUC_TC_017
+---
+automation_status: pending
+category: required
+expected_result: File should upload successfully.
+id: AUC_TC_018
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Upload supported file.
+tags: []
+title: Test case AUC_TC_018
+---
+automation_status: pending
+category: required
+expected_result: Raise Issue button should remain disabled.
+id: AUC_TC_020
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Fill only partial information.
+tags: []
+title: Test case AUC_TC_020
+---
+automation_status: pending
+category: required
+expected_result: Issue should be created successfully and reflected in the system.
+id: AUC_TC_021
+module: auditor_coverage_raise_issue
+preconditions: Mandatory fields are filled.
+priority: medium
+steps:
+- Enter all required details and click Raise Issue.
+tags: []
+title: Test case AUC_TC_021
+---
+automation_status: pending
+category: required
+expected_result: Popup should close without saving changes.
+id: AUC_TC_022
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Click Cancel button.
+tags: []
+title: Test case AUC_TC_022
+---
+automation_status: pending
+category: required
+expected_result: Popup should close successfully.
+id: AUC_TC_023
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Click Close icon.
+tags: []
+title: Test case AUC_TC_023
+---
+automation_status: pending
+category: required
+expected_result: Appropriate error message should be displayed without application
+  crash.
+id: AUC_TC_024
+module: auditor_coverage_raise_issue
+preconditions: Application is accessible.
+priority: medium
+steps:
+- Submit issue during backend failure.
+tags: []
+title: Test case AUC_TC_024
+---
+automation_status: pending
+category: required
+expected_result: Dashboard cards, charts, Audit Status and Audit History sections
+  should load successfully
+id: AUC_TC_001
+module: auditor_coverage
+preconditions: User has access to Auditor module
+priority: medium
+steps:
+- Navigate to Audit → Coverage
+tags: []
+title: Test case AUC_TC_001
+---
+automation_status: pending
+category: required
+expected_result: Summary cards should display correct counts and values
+id: AUC_TC_002
+module: auditor_coverage
+preconditions: Audit data exists
+priority: medium
+steps:
+- Open Coverage page
+tags: []
+title: Test case AUC_TC_002
+---
+automation_status: pending
+category: required
+expected_result: Corresponding section should be displayed successfully
+id: AUC_TC_003
+module: auditor_coverage
+preconditions: User is on Coverage page
+priority: medium
+steps:
+- Switch between Audit Status and Audit History tabs
+tags: []
+title: Test case AUC_TC_003
+---
+automation_status: pending
+category: required
+expected_result: Child records should be displayed and hidden correctly
+id: AUC_TC_004
+module: auditor_coverage
+preconditions: Entity data exists
+priority: medium
+steps:
+- Expand and collapse Entity and Category levels
+tags: []
+title: Test case AUC_TC_004
+---
+automation_status: pending
+category: required
+expected_result: Progress values should reflect actual audit data
+id: AUC_TC_005
+module: auditor_coverage
+preconditions: Audit data exists
+priority: medium
+steps:
+- Observe progress bars and percentages
+tags: []
+title: Test case AUC_TC_005
+---
+automation_status: pending
+category: required
+expected_result: Verification Details popup should open successfully
+id: AUC_TC_006
+module: auditor_coverage
+preconditions: Category available for verification
+priority: medium
+steps:
+- Click Verify Now
+tags: []
+title: Test case AUC_TC_006
+---
+automation_status: pending
+category: required
+expected_result: Document should upload successfully and verification should complete
+id: AUC_TC_007
+module: auditor_coverage
+preconditions: Verification popup is open
+priority: medium
+steps:
+- Upload supported file and verify
+tags: []
+title: Test case AUC_TC_007
+---
+automation_status: pending
+category: required
+expected_result: Appropriate validation message should be displayed
+id: AUC_TC_008
+module: auditor_coverage
+preconditions: Verification popup is open
+priority: medium
+steps:
+- Upload invalid file like word, exe, txt, etc
+tags: []
+title: Test case AUC_TC_008
+---
+automation_status: pending
+category: required
+expected_result: Raise Issue popup should open successfully
+id: AUC_TC_009
+module: auditor_coverage
+preconditions: User has permission to raise issue
+priority: medium
+steps:
+- Click Raise Issue button
+tags: []
+title: Test case AUC_TC_009
+---
+automation_status: pending
+category: required
+expected_result: Raise Issue button should be disabled.
+id: AUC_TC_010
+module: auditor_coverage
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Submit form without mandatory fields
+tags: []
+title: Test case AUC_TC_010
+---
+automation_status: pending
+category: required
+expected_result: Issue should be created successfully
+id: AUC_TC_011
+module: auditor_coverage
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Enter all required details and submit
+tags: []
+title: Test case AUC_TC_011
+---
+automation_status: pending
+category: required
+expected_result: Related issue details should be displayed
+id: AUC_TC_025
+module: auditor_coverage
+preconditions: Issues exist
+priority: medium
+steps:
+- Click issue count link
+tags: []
+title: Test case AUC_TC_025
+---
+automation_status: pending
+category: required
+expected_result: Status, charts and progress indicators should be updated with Verified
+  label
+id: AUC_TC_026
+module: auditor_coverage
+preconditions: Verification completed
+priority: medium
+steps:
+- Refresh page after verification
+tags: []
+title: Test case AUC_TC_026
+---
+automation_status: pending
+category: required
+expected_result: Issue creation, verification and status changes should be displayed
+id: AUC_TC_027
+module: auditor_coverage
+preconditions: Audit activities exist
+priority: medium
+steps:
+- Open Audit History tab
+tags: []
+title: Test case AUC_TC_027
+---
+automation_status: pending
+category: required
+expected_result: Matching history records should be displayed
+id: AUC_TC_028
+module: auditor_coverage
+preconditions: Audit history records exist
+priority: medium
+steps:
+- Search using keyword
+tags: []
+title: Test case AUC_TC_028
+---
+automation_status: pending
+category: required
+expected_result: Records belonging to selected dates should be displayed. If history
+  doesn't exists, system displays "No data found"
+id: AUC_TC_029
+module: auditor_coverage
+preconditions: Audit history exists
+priority: medium
+steps:
+- Apply date range filter
+tags: []
+title: Test case AUC_TC_029
+---
+automation_status: pending
+category: required
+expected_result: Records should be filtered correctly
+id: AUC_TC_030
+module: auditor_coverage
+preconditions: Audit history exists
+priority: medium
+steps:
+- check the combinations of Data Verification, Clause Status Changed, Issue Raised,
+  Issue status Changed, Issue Document Added, Corrective Action Added, Audit Launched,
+  Audit Completed
+tags: []
+title: Test case AUC_TC_030
+---
+automation_status: pending
+category: required
+expected_result: Activity description, time and user information should be displayed
+  correctly
+id: AUC_TC_031
+module: auditor_coverage
+preconditions: Audit activities exist
+priority: medium
+steps:
+- Open Audit History
+tags: []
+title: Test case AUC_TC_031
+---
+automation_status: pending
+category: required
+expected_result: Appropriate No Data message should be displayed
+id: AUC_TC_032
+module: auditor_coverage
+preconditions: No audit data available
+priority: medium
+steps:
+- Open Coverage page
+tags: []
+title: Test case AUC_TC_032
+---
+automation_status: pending
+category: required
+expected_result: Issue summary cards and issue list should be displayed successfully
+id: AUI_TC_001
+module: auditor_issue_tracker
+preconditions: User has access to Auditor module
+priority: medium
+steps:
+- Navigate to Audit → Issue Tracker
+tags: []
+title: Test case AUI_TC_001
+---
+automation_status: pending
+category: required
+expected_result: All columns should be visible and aligned properly
+id: AUI_TC_002
+module: auditor_issue_tracker
+preconditions: Issue records exist
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_002
+---
+automation_status: pending
+category: required
+expected_result: Matching issues should be displayed
+id: AUI_TC_003
+module: auditor_issue_tracker
+preconditions: Issues exist
+priority: medium
+steps:
+- Search using Issue ID or Description
+tags: []
+title: Test case AUI_TC_003
+---
+automation_status: pending
+category: required
+expected_result: Raise Issue popup should open successfully
+id: AUI_TC_004
+module: auditor_issue_tracker
+preconditions: User has permission
+priority: medium
+steps:
+- Click Raise Issue button
+tags: []
+title: Test case AUI_TC_004
+---
+automation_status: pending
+category: required
+expected_result: Raise Issue button should be in disable state
+id: AUI_TC_005
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Leave required fields empty and submit
+tags: []
+title: Test case AUI_TC_005
+---
+automation_status: pending
+category: required
+expected_result: Issue should be created successfully
+id: AUI_TC_006
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Fill all mandatory fields and submit
+tags: []
+title: Test case AUI_TC_006
+---
+automation_status: pending
+category: required
+expected_result: System should restrict input or display validation message
+id: AUI_TC_007
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Enter more than allowed characters
+tags: []
+title: Test case AUI_TC_007
+---
+automation_status: pending
+category: required
+expected_result: File should be uploaded successfully
+id: AUI_TC_008
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Upload supported document
+tags: []
+title: Test case AUI_TC_008
+---
+automation_status: pending
+category: required
+expected_result: Appropriate validation message should be displayed
+id: AUI_TC_009
+module: auditor_issue_tracker
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Upload unsupported or oversized file
+tags: []
+title: Test case AUI_TC_009
+---
+automation_status: pending
+category: required
+expected_result: Status change popup should open
+id: AUI_TC_010
+module: auditor_issue_tracker
+preconditions: Existing issue available
+priority: medium
+steps:
+- Change status from dropdown
+tags: []
+title: Test case AUI_TC_010
+---
+automation_status: pending
+category: required
+expected_result: Validation should be displayed
+id: AUI_TC_011
+module: auditor_issue_tracker
+preconditions: Status popup is open
+priority: medium
+steps:
+- Change status without uploading file
+tags: []
+title: Test case AUI_TC_011
+---
+automation_status: pending
+category: required
+expected_result: System should restrict input or display validation message
+id: AUI_TC_012
+module: auditor_issue_tracker
+preconditions: Status popup is open
+priority: medium
+steps:
+- Enter remarks exceeding limit
+tags: []
+title: Test case AUI_TC_012
+---
+automation_status: pending
+category: required
+expected_result: Status should be updated successfully
+id: AUI_TC_013
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Update status and save
+tags: []
+title: Test case AUI_TC_013
+---
+automation_status: pending
+category: required
+expected_result: Summary cards should display updated counts
+id: AUI_TC_016
+module: auditor_issue_tracker
+preconditions: Status update completed
+priority: medium
+steps:
+- Refresh Issue Tracker page
+tags: []
+title: Test case AUI_TC_016
+---
+automation_status: pending
+category: required
+expected_result: Add Corrective Action popup should open
+id: AUI_TC_017
+module: auditor_issue_tracker
+preconditions: Issue exists
+priority: medium
+steps:
+- Click action menu
+tags: []
+title: Test case AUI_TC_017
+---
+automation_status: pending
+category: required
+expected_result: Save button should in disable state
+id: AUI_TC_018
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Submit without required values
+tags: []
+title: Test case AUI_TC_018
+---
+automation_status: pending
+category: required
+expected_result: Selected owner should be displayed successfully
+id: AUI_TC_019
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Select owner
+tags: []
+title: Test case AUI_TC_019
+---
+automation_status: pending
+category: required
+expected_result: Validation should be displayed
+id: AUI_TC_021
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Enter more than allowed characters
+tags: []
+title: Test case AUI_TC_021
+---
+automation_status: pending
+category: required
+expected_result: Corrective action should be created successfully
+id: AUI_TC_022
+module: auditor_issue_tracker
+preconditions: Popup is open
+priority: medium
+steps:
+- Fill required details and save
+tags: []
+title: Test case AUI_TC_022
+---
+automation_status: pending
+category: required
+expected_result: Corrective action details popup should open
+id: AUI_TC_023
+module: auditor_issue_tracker
+preconditions: Corrective actions exist
+priority: medium
+steps:
+- Click corrective action count
+tags: []
+title: Test case AUI_TC_023
+---
+automation_status: pending
+category: required
+expected_result: Uploaded document details should be displayed
+id: AUI_TC_024
+module: auditor_issue_tracker
+preconditions: Documents exist
+priority: medium
+steps:
+- Click supporting docs count
+tags: []
+title: Test case AUI_TC_024
+---
+automation_status: pending
+category: required
+expected_result: Supporting document count should increase accordingly
+id: AUI_TC_025
+module: auditor_issue_tracker
+preconditions: Document uploaded successfully
+priority: medium
+steps:
+- Refresh page
+tags: []
+title: Test case AUI_TC_025
+---
+automation_status: pending
+category: required
+expected_result: Correct user and timestamp should be displayed
+id: AUI_TC_026
+module: auditor_issue_tracker
+preconditions: Issue modifications exist
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_026
+---
+automation_status: pending
+category: required
+expected_result: Appropriate "No Records Found" message should be displayed
+id: AUI_TC_027
+module: auditor_issue_tracker
+preconditions: No issue records available
+priority: medium
+steps:
+- Open Issue Tracker page
+tags: []
+title: Test case AUI_TC_027
+---
+allure:
+  severity: critical
+  story: User authentication
+automation_status: automated
+category: required
+description: 'Verify that a user with valid credentials can log in and reach the application
+  dashboard. The environment heading (h3) must be visible and non-empty after login.
+  This is a required check because authentication is both a security boundary and
+  the entry point to every other journey.
+
+  '
+expected_result: h3 heading is visible and non-empty; URL is no longer the login page
+fixtures:
+- login_page
+- logout_page
+id: TC001
+module: authentication
+page_objects:
+- LoginPage
+preconditions:
+- Application is reachable at BASE_URL
+- Valid credentials are set in .env (LOGIN_USERNAME, LOGIN_PASSWORD)
+priority: critical
+steps:
+- action: navigate
+  target: BASE_URL
+- action: fill
+  locator: '#email'
+  value: LOGIN_USERNAME
+- action: fill
+  locator: '#pswrd'
+  value: LOGIN_PASSWORD
+- action: click
+  locator: button[type='submit']
+- action: assert_visible
+  locator: h3
+tags:
+- smoke
+- regression
+- authentication
+- security
+title: Successful login with valid credentials
+---
+allure:
+  severity: critical
+  story: User authentication
+automation_status: automated
+category: required
+description: 'Verify the full login → logout cycle. After logout the user must be
+  returned to the login screen with the submit button visible. Required because session
+  termination is a security control.
+
+  '
+expected_result: Login page submit button is visible; user is fully signed out
+fixtures:
+- login_page
+- logout_page
+id: TC002
+module: authentication
+page_objects:
+- LoginPage
+- LogoutPage
+preconditions:
+- TC001 must pass (login works)
+priority: critical
+steps:
+- action: login
+  value: valid_credentials
+- action: click
+  target: profile menu
+- action: click
+  target: logout button
+- action: click
+  target: logout confirmation button
+- action: assert_visible
+  locator: button[type='submit']
+tags:
+- smoke
+- regression
+- authentication
+- security
+title: Login followed by successful logout
+---
+automation_status: pending
+category: required
+expected_result: Mandatory fields should be marked with an asterisk (*)
+id: CUST_ADD_036
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Observe mandatory field labels
+tags: []
+title: Test case CUST_ADD_036
+---
+automation_status: pending
+category: required
+expected_result: Redirected to login page
+id: SC1_BIO_23
+module: scope_1_–_bioenergy
+preconditions: User logged out
+priority: medium
+steps:
+- Access Scope 1 URL
+tags: []
+title: Test case SC1_BIO_23
+---
+allure:
+  severity: critical
+  story: User authentication
+automation_status: automated
+category: important
+description: 'Verify that entering wrong credentials does not grant access. A toast/error
+  message should appear and the user must remain on the login page. Prevents credential-bypass
+  regressions.
+
+  '
+expected_result: Error toast is visible; dashboard heading is NOT present; URL remains
+  login page
+fixtures:
+- login_page
+id: TC003
+module: authentication
+page_objects:
+- LoginPage
+preconditions:
+- Invalid credentials are set in .env (LOGIN_USERNAME_INVALID, LOGIN_PASSWORD_INVALID)
+priority: high
+steps:
+- action: navigate
+  target: BASE_URL
+- action: fill
+  locator: '#email'
+  value: LOGIN_USERNAME_INVALID
+- action: fill
+  locator: '#pswrd'
+  value: LOGIN_PASSWORD_INVALID
+- action: click
+  locator: button[type='submit']
+- action: assert_visible
+  locator: hot-toast
+tags:
+- regression
+- authentication
+- security
+- negative
+title: Invalid credentials show appropriate error
+---
+automation_status: pending
+category: important
+expected_result: System should validate GST number format as per standard (15-character
+  GSTIN). Invalid GST formats should be rejected with an appropriate validation message
+  and record should not be saved. Sample format(27ABCDE1234F1Z1)
+id: CUST_ADD_008
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter an invalid GST number in GST / Tax ID field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_008
+---
+automation_status: pending
+category: important
+expected_result: System should validate uniqueness of GST / Tax ID. Duplicate GST
+  values should be rejected with an appropriate validation message and the record
+  should not be saved.
+id: CUST_ADD_009
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer List
+- Click Add Customer
+- Enter an existing GST / Tax ID in the GST field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_009
+---
+automation_status: pending
+category: important
+expected_result: System should accept valid Street Name and save the record successfully
+id: CUST_ADD_014
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter valid values in Street Name
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_014
+---
+automation_status: pending
+category: important
+expected_result: System should accept valid Latitude and Longitude fields and save
+  the record successfully
+id: CUST_ADD_021
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter valid inputs in Latitude and Longitude fields
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_021
+---
+automation_status: pending
+category: important
+expected_result: System should accept the mobile number and allow the record to be
+  saved successfully
+id: CUST_ADD_025
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter a valid 10-digit mobile number
+- Save the form
+tags: []
+title: Test case CUST_ADD_025
+---
+automation_status: pending
+category: important
+expected_result: System should accept the minimum required length and allow save
+id: CUST_ADD_027
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter a 10-digit mobile number
+tags: []
+title: Test case CUST_ADD_027
+---
+automation_status: pending
+category: important
+expected_result: Customer details should be saved successfully and the user should
+  be redirected to the Customer list page
+id: CUST_ADD_032
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid customer data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_032
+---
+automation_status: pending
+category: important
+expected_result: Customer details should be saved successfully and a new empty Customer
+  form should be displayed
+id: CUST_ADD_033
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid customer data
+- Click Save & Add New
+tags: []
+title: Test case CUST_ADD_033
+---
+automation_status: pending
+category: important
+expected_result: Saved customer record should be visible in the list
+id: CUST_ADD_037
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer list view
+tags: []
+title: Test case CUST_ADD_037
+---
+allure:
+  severity: critical
+  story: Emission data entry
+automation_status: automated
+category: important
+description: 'Verify that an authenticated user can open the Add Data form, select
+  a random entity from the dropdown, pick today''s date, choose a random emission
+  source, enter a 4-digit quantity, and successfully save the entry. This is the primary
+  data-entry happy path — high business impact.
+
+  '
+expected_result: Entry is saved; no error toast appears; form closes or resets
+fixtures:
+- fill_form
+id: TC004
+module: emission_data
+page_objects:
+- FillForm
+preconditions:
+- User is logged in
+- At least one entity and one emission source exist in the system
+priority: high
+steps:
+- action: click
+  locator: button[name='Add Data']
+- action: select_random
+  locator: '[placeholder=''Select Entity'']'
+  target: Select Entity dropdown
+- action: fill_date
+  locator: '#cdk-accordion-child-0 app-date-picker input'
+  target: date picker
+  value: today
+- action: select_random
+  locator: '[placeholder=''Select Emission Source'']'
+  target: Select Emission Source dropdown
+- action: fill
+  locator: '#cdk-accordion-child-0 app-input-field input'
+  target: quantity input
+  value: random_4_digit_integer
+- action: click
+  locator: button[name='Save Entry']
+- action: handle_duplicate_dialog_if_present
+tags:
+- regression
+- data_entry
+- smoke
+title: Submit emission data entry with random entity and emission source
+---
+allure:
+  severity: critical
+  story: Emission formula validation
+automation_status: automated
+category: important
+description: 'Verify that entering quantity=2000 for entity ''Win1 Child 1'' with
+  emission source ''scope 1 | Bioenergy | Renewable_source'' produces a displayed
+  emission value of exactly 0.0234 TCO2e. Validates the core calculation formula:
+  Emission = Quantity × Emission Factor / 1000.
+
+  '
+expected_result: Emission value displayed is 0.0234 TCO2e
+fixtures:
+- fill_form_1
+id: TC005
+module: emission_data
+page_objects:
+- FillForm1
+preconditions:
+- User is logged in
+- Entity 'Win1 Child 1' exists
+- Emission source 'scope 1 | Bioenergy | Renewable_source' exists
+priority: high
+steps:
+- action: click
+  locator: Add Data button
+- action: fill_and_enter
+  locator: '[placeholder=''Select Entity'']'
+  value: Win1 Child 1
+- action: fill_date
+  locator: app-date-picker input[placeholder='Select date']
+  value: today
+- action: fill_and_enter
+  locator: '[placeholder=''Select Emission Source'']'
+  value: scope 1 | Bioenergy | Renewable_source
+- action: fill
+  locator: app-input-field[placeholder='Enter Quantity Consumed'] input
+  value: '2000'
+- action: click
+  locator: Save Entry button
+- action: handle_duplicate_dialog_if_present
+- action: assert_text
+  expected: '0.0234'
+  locator: xpath=//app-detail-section//dl//div[9]/dt
+tags:
+- regression
+- data_entry
+- formula_validation
+title: Submit emission data with fixed entity, source and quantity; verify formula
+  result
+---
+allure:
+  severity: critical
+  story: Emission formula validation
+automation_status: automated
+category: important
+description: 'After saving an entry, read the displayed Quantity, Emission Factor,
+  and Emission (TCO2e) values from the detail view and verify that the formula Emission
+  = Quantity × Emission Factor / 1000 holds within a tolerance of 1. Covers the business-critical
+  calculation that feeds regulatory reporting.
+
+  '
+expected_result: abs(displayed_emission - (quantity * factor / 1000)) <= 1
+fixtures:
+- fill_form
+- formula_check_page
+id: TC006
+module: emission_data
+page_objects:
+- FormulaCheckPage
+preconditions:
+- TC004 or TC005 has run and an entry has been saved
+priority: high
+steps:
+- action: read_field
+  label: Quantity Consumed
+- action: read_field
+  label: Emission Factor
+- action: read_field
+  label: Emission (TCO2e)
+- action: assert_formula
+  formula: Emission = Quantity × EmissionFactor / 1000
+  tolerance: 1
+tags:
+- regression
+- formula_validation
+- compliance
+title: Emission formula calculation verification (Emission = Qty × Factor / 1000)
+---
+automation_status: pending
+category: useful
+expected_result: Customer List page loads
+id: CUST_ADD_001
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Customer module
+tags: []
+title: Test case CUST_ADD_001
+---
+automation_status: pending
+category: useful
+expected_result: “No Customer Added” shown
+id: CUST_ADD_002
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Open Customer List
+tags: []
+title: Test case CUST_ADD_002
+---
+automation_status: pending
+category: useful
+expected_result: Add Customer form opens
+id: CUST_ADD_003
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+tags: []
+title: Test case CUST_ADD_003
+---
+automation_status: pending
+category: useful
+expected_result: System should allow entry up to the maximum limit (30 characters).
+  When the limit is exceeded, system should display a validation message “Value cannot
+  exceed 30 characters.” and restrict further input.
+id: CUST_ADD_004
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter 31 character in the Customer Name field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_004
+---
+automation_status: pending
+category: useful
+expected_result: Error message shown "This field is required"
+id: CUST_ADD_005
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Leave name blank → Save
+tags: []
+title: Test case CUST_ADD_005
+---
+automation_status: pending
+category: useful
+expected_result: System should accept the GST value
+id: CUST_ADD_007
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter valid GST
+tags: []
+title: Test case CUST_ADD_007
+---
+automation_status: pending
+category: useful
+expected_result: System should validate the minimum length requirement for the GST/TAX  field.
+  If minimum length is greater than 1, system should display a validation message
+  and prevent saving the record.
+id: CUST_ADD_010
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter a single character in the GST/TAX  field
+- Fill all other mandatory fields with valid data
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_010
+---
+automation_status: pending
+category: useful
+expected_result: Accepted
+id: CUST_ADD_011
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Enter location name
+tags: []
+title: Test case CUST_ADD_011
+---
+automation_status: pending
+category: useful
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_013
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter exactly 30 characters in Location Name
+- Attempt to enter more than 30 characters
+tags: []
+title: Test case CUST_ADD_013
+---
+automation_status: pending
+category: useful
+expected_result: System should restrict input or display validation message indicating
+  maximum length exceeded
+id: CUST_ADD_015
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter 255+ characters in Street Name
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_015
+---
+automation_status: pending
+category: useful
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_017
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in State field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_017
+---
+automation_status: pending
+category: useful
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_018
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in Country field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_018
+---
+automation_status: pending
+category: useful
+expected_result: System should allow input up to 30 characters. When exceeded, system
+  should display message “Value cannot exceed 30 characters.” and restrict further
+  input.
+id: CUST_ADD_019
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Add Customer
+- Enter more than 30 characters in Zip-Code field
+- Fill other mandatory fields
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_019
+---
+automation_status: pending
+category: useful
+expected_result: By default, IST selected
+id: CUST_ADD_020
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Observe Time-Zone
+tags: []
+title: Test case CUST_ADD_020
+---
+automation_status: pending
+category: useful
+expected_result: System allows to  enter value. Accepted
+id: CUST_ADD_022
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter valid Point of Contact field
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_022
+---
+automation_status: pending
+category: useful
+expected_result: Accepted
+id: CUST_ADD_023
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter invalid Email field
+- Click Save & Close
+tags: []
+title: Test case CUST_ADD_023
+---
+automation_status: pending
+category: useful
+expected_result: System should display a validation message indicating that the entered
+  email address is invalid
+id: CUST_ADD_024
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter an invalid email address in the Email field
+- Attempt to save or move focus out of the field
+tags: []
+title: Test case CUST_ADD_024
+---
+automation_status: pending
+category: useful
+expected_result: System should reject alphabetic input and display a validation message
+id: CUST_ADD_026
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter alphabetic characters in Mobile Number field
+tags: []
+title: Test case CUST_ADD_026
+---
+automation_status: pending
+category: useful
+expected_result: System should restrict input or display validation message indicating
+  maximum length exceeded
+id: CUST_ADD_028
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter more than 10 digits in Mobile Number field
+tags: []
+title: Test case CUST_ADD_028
+---
+automation_status: pending
+category: useful
+expected_result: System should not allow negative or special characters and should
+  display a validation message
+id: CUST_ADD_029
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Enter negative value or special characters in Mobile Number field
+tags: []
+title: Test case CUST_ADD_029
+---
+automation_status: pending
+category: useful
+expected_result: Mobile Number field should not display up/down spinner controls.
+  Field should allow manual numeric entry only.
+id: CUST_ADD_030
+module: customer
+preconditions: User is logged in and Add Customer form is open
+priority: medium
+steps:
+- Navigate to Add Customer form
+- Locate the Mobile Number input field
+- Observe the field UI
+- Click inside the Mobile Number field
+tags: []
+title: Test case CUST_ADD_030
+---
+automation_status: pending
+category: useful
+expected_result: System should allow the user to add more than one location
+id: CUST_ADD_031
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Add 2+ locations
+tags: []
+title: Test case CUST_ADD_031
+---
+automation_status: pending
+category: useful
+expected_result: Entered data should be discarded and the user should be navigated
+  back to the previous page
+id: CUST_ADD_034
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Cancel
+tags: []
+title: Test case CUST_ADD_034
+---
+automation_status: pending
+category: useful
+expected_result: Sections should expand and collapse smoothly without any UI issues
+id: CUST_ADD_035
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Expand and collapse form sections
+tags: []
+title: Test case CUST_ADD_035
+---
+automation_status: pending
+category: useful
+expected_result: Import dialog should open allowing the user to upload an Excel file
+id: CUST_ADD_038
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Click Import Excel button
+tags: []
+title: Test case CUST_ADD_038
+---
+automation_status: pending
+category: useful
+expected_result: System should reject the file upload and display an appropriate error
+  message
+id: CUST_ADD_039
+module: customer
+preconditions: User logged in and open form
+priority: medium
+steps:
+- Upload an unsupported file format
+tags: []
+title: Test case CUST_ADD_039
+---
+allure:
+  severity: normal
+  story: Emission data entry
+automation_status: automated
+category: useful
+description: 'Verify that when a duplicate entry is submitted the confirmation dialog
+  appears and clicking ''Save'' in the dialog completes the save successfully. Edge
+  case that currently has explicit handling in the page object.
+
+  '
+expected_result: Dialog closes; entry saved; no unhandled error
+fixtures:
+- fill_form
+id: TC007
+module: emission_data
+page_objects:
+- FillForm
+- FillForm1
+preconditions:
+- An entry with the same entity/date/source combination already exists
+priority: medium
+steps:
+- action: submit_duplicate_entry
+- action: assert_visible
+  locator: mat-dialog-container app-generic-dialog button
+  text: Save
+- action: click
+  locator: mat-dialog-container app-generic-dialog button[text='Save']
+tags:
+- regression
+- edge_case
+title: Duplicate entry dialog — confirm save on duplicate submission
+---
+automation_status: pending
+category: useful
+expected_result: Bioenergy section is visible
+id: SC1_BIO_01
+module: scope_1_–_bioenergy
+preconditions: User logged in, Scope 1 data exists
+priority: medium
+steps:
+- Navigate to Scope 1 → Bioenergy
+tags: []
+title: Test case SC1_BIO_01
+---
+automation_status: pending
+category: useful
+expected_result: Title displayed as “1. Bioenergy”
+id: SC1_BIO_02
+module: scope_1_–_bioenergy
+preconditions: Bioenergy section visible
+priority: medium
+steps:
+- Observe section header
+tags: []
+title: Test case SC1_BIO_02
+---
+automation_status: pending
+category: useful
+expected_result: Facility names displayed correctly
+id: SC1_BIO_04
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Facility column
+tags: []
+title: Test case SC1_BIO_04
+---
+automation_status: pending
+category: useful
+expected_result: Correct value displayed
+id: SC1_BIO_05
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biodiesel Emission
+tags: []
+title: Test case SC1_BIO_05
+---
+automation_status: pending
+category: useful
+expected_result: Correct value displayed
+id: SC1_BIO_08
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Biogas Emission
+tags: []
+title: Test case SC1_BIO_08
+---
+automation_status: pending
+category: useful
+expected_result: Facility totals calculated correctly
+id: SC1_BIO_10
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Check Total Emissions column
+tags: []
+title: Test case SC1_BIO_10
+---
+automation_status: pending
+category: useful
+expected_result: Totals summed correctly across facilities
+id: SC1_BIO_11
+module: scope_1_–_bioenergy
+preconditions: Multiple facilities present
+priority: medium
+steps:
+- Check Total row
+tags: []
+title: Test case SC1_BIO_11
+---
+automation_status: pending
+category: useful
+expected_result: Missing values shown as “–”
+id: SC1_BIO_12
+module: scope_1_–_bioenergy
+preconditions: Partial data exists
+priority: medium
+steps:
+- Check empty fields
+tags: []
+title: Test case SC1_BIO_12
+---
+automation_status: pending
+category: useful
+expected_result: Zero displayed correctly, no error
+id: SC1_BIO_15
+module: scope_1_–_bioenergy
+preconditions: Zero data exists
+priority: medium
+steps:
+- Load table
+tags: []
+title: Test case SC1_BIO_15
+---
+automation_status: pending
+category: useful
+expected_result: Values rounded as per rule
+id: SC1_BIO_18
+module: scope_1_–_bioenergy
+preconditions: Decimal data exists
+priority: medium
+steps:
+- Check emission values
+tags: []
+title: Test case SC1_BIO_18
+---
+automation_status: pending
+category: useful
+expected_result: Correct units displayed
+id: SC1_BIO_19
+module: scope_1_–_bioenergy
+preconditions: Table loaded
+priority: medium
+steps:
+- Observe column headers
+tags: []
+title: Test case SC1_BIO_19
+---
+automation_status: pending
+category: useful
+expected_result: Data remains unchanged
+id: SC1_BIO_20
+module: scope_1_–_bioenergy
+preconditions: Data exists
+priority: medium
+steps:
+- Refresh page
+tags: []
+title: Test case SC1_BIO_20
+---
+automation_status: pending
+category: useful
+expected_result: “No data available” or empty state shown
+id: SC1_BIO_21
+module: scope_1_–_bioenergy
+preconditions: No data
+priority: medium
+steps:
+- Open Bioenergy section
+tags: []
+title: Test case SC1_BIO_21
+---
+automation_status: pending
+category: useful
+expected_result: Table loads within acceptable time
+id: SC1_BIO_22
+module: scope_1_–_bioenergy
+preconditions: Normal network
+priority: medium
+steps:
+- Load Bioenergy section
+tags: []
+title: Test case SC1_BIO_22
+---

@@ -1,0 +1,234 @@
+automation_status: pending
+category: ''
+expected_result: Dashboard cards, charts, Audit Status and Audit History sections
+  should load successfully
+id: AUC_TC_001
+module: auditor_coverage
+preconditions: User has access to Auditor module
+priority: medium
+steps:
+- Navigate to Audit → Coverage
+tags: []
+title: Test case AUC_TC_001
+---
+automation_status: pending
+category: ''
+expected_result: Summary cards should display correct counts and values
+id: AUC_TC_002
+module: auditor_coverage
+preconditions: Audit data exists
+priority: medium
+steps:
+- Open Coverage page
+tags: []
+title: Test case AUC_TC_002
+---
+automation_status: pending
+category: ''
+expected_result: Corresponding section should be displayed successfully
+id: AUC_TC_003
+module: auditor_coverage
+preconditions: User is on Coverage page
+priority: medium
+steps:
+- Switch between Audit Status and Audit History tabs
+tags: []
+title: Test case AUC_TC_003
+---
+automation_status: pending
+category: ''
+expected_result: Child records should be displayed and hidden correctly
+id: AUC_TC_004
+module: auditor_coverage
+preconditions: Entity data exists
+priority: medium
+steps:
+- Expand and collapse Entity and Category levels
+tags: []
+title: Test case AUC_TC_004
+---
+automation_status: pending
+category: ''
+expected_result: Progress values should reflect actual audit data
+id: AUC_TC_005
+module: auditor_coverage
+preconditions: Audit data exists
+priority: medium
+steps:
+- Observe progress bars and percentages
+tags: []
+title: Test case AUC_TC_005
+---
+automation_status: pending
+category: ''
+expected_result: Verification Details popup should open successfully
+id: AUC_TC_006
+module: auditor_coverage
+preconditions: Category available for verification
+priority: medium
+steps:
+- Click Verify Now
+tags: []
+title: Test case AUC_TC_006
+---
+automation_status: pending
+category: ''
+expected_result: Document should upload successfully and verification should complete
+id: AUC_TC_007
+module: auditor_coverage
+preconditions: Verification popup is open
+priority: medium
+steps:
+- Upload supported file and verify
+tags: []
+title: Test case AUC_TC_007
+---
+automation_status: pending
+category: ''
+expected_result: Appropriate validation message should be displayed
+id: AUC_TC_008
+module: auditor_coverage
+preconditions: Verification popup is open
+priority: medium
+steps:
+- Upload invalid file like word, exe, txt, etc
+tags: []
+title: Test case AUC_TC_008
+---
+automation_status: pending
+category: ''
+expected_result: Raise Issue popup should open successfully
+id: AUC_TC_009
+module: auditor_coverage
+preconditions: User has permission to raise issue
+priority: medium
+steps:
+- Click Raise Issue button
+tags: []
+title: Test case AUC_TC_009
+---
+automation_status: pending
+category: ''
+expected_result: Raise Issue button should be disabled.
+id: AUC_TC_010
+module: auditor_coverage
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Submit form without mandatory fields
+tags: []
+title: Test case AUC_TC_010
+---
+automation_status: pending
+category: ''
+expected_result: Issue should be created successfully
+id: AUC_TC_011
+module: auditor_coverage
+preconditions: Raise Issue popup is open
+priority: medium
+steps:
+- Enter all required details and submit
+tags: []
+title: Test case AUC_TC_011
+---
+automation_status: pending
+category: ''
+expected_result: Related issue details should be displayed
+id: AUC_TC_025
+module: auditor_coverage
+preconditions: Issues exist
+priority: medium
+steps:
+- Click issue count link
+tags: []
+title: Test case AUC_TC_025
+---
+automation_status: pending
+category: ''
+expected_result: Status, charts and progress indicators should be updated with Verified
+  label
+id: AUC_TC_026
+module: auditor_coverage
+preconditions: Verification completed
+priority: medium
+steps:
+- Refresh page after verification
+tags: []
+title: Test case AUC_TC_026
+---
+automation_status: pending
+category: ''
+expected_result: Issue creation, verification and status changes should be displayed
+id: AUC_TC_027
+module: auditor_coverage
+preconditions: Audit activities exist
+priority: medium
+steps:
+- Open Audit History tab
+tags: []
+title: Test case AUC_TC_027
+---
+automation_status: pending
+category: ''
+expected_result: Matching history records should be displayed
+id: AUC_TC_028
+module: auditor_coverage
+preconditions: Audit history records exist
+priority: medium
+steps:
+- Search using keyword
+tags: []
+title: Test case AUC_TC_028
+---
+automation_status: pending
+category: ''
+expected_result: Records belonging to selected dates should be displayed. If history
+  doesn't exists, system displays "No data found"
+id: AUC_TC_029
+module: auditor_coverage
+preconditions: Audit history exists
+priority: medium
+steps:
+- Apply date range filter
+tags: []
+title: Test case AUC_TC_029
+---
+automation_status: pending
+category: ''
+expected_result: Records should be filtered correctly
+id: AUC_TC_030
+module: auditor_coverage
+preconditions: Audit history exists
+priority: medium
+steps:
+- check the combinations of Data Verification, Clause Status Changed, Issue Raised,
+  Issue status Changed, Issue Document Added, Corrective Action Added, Audit Launched,
+  Audit Completed
+tags: []
+title: Test case AUC_TC_030
+---
+automation_status: pending
+category: ''
+expected_result: Activity description, time and user information should be displayed
+  correctly
+id: AUC_TC_031
+module: auditor_coverage
+preconditions: Audit activities exist
+priority: medium
+steps:
+- Open Audit History
+tags: []
+title: Test case AUC_TC_031
+---
+automation_status: pending
+category: ''
+expected_result: Appropriate No Data message should be displayed
+id: AUC_TC_032
+module: auditor_coverage
+preconditions: No audit data available
+priority: medium
+steps:
+- Open Coverage page
+tags: []
+title: Test case AUC_TC_032
+---

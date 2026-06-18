@@ -1,0 +1,240 @@
+automation_status: pending
+category: ''
+expected_result: '1. Allow the user to select the required data .
+
+  2. System should display the audit based on the date selection'
+id: AL_TC_001
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Select Monthly, Quarterly, Financial Year, Calendar Year, Custom Range,
+- Frequently Used, Last 30 Days, Last 3 Months, Last 6 Months, Last 1 Year,
+- Current Financial Year, Last Financial Year, Current Quarter, Last Quarter,
+- Till Date, Clear Filter
+tags: []
+title: Test case AL_TC_001
+---
+automation_status: pending
+category: ''
+expected_result: '1. Search bar should allow the user to enter text.
+
+  2. System should display the correcty matched results'
+id: AL_TC_002
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Type 'testing' in Search bar
+tags: []
+title: Test case AL_TC_002
+---
+automation_status: pending
+category: ''
+expected_result: '1. ''Sort&filter'' and ''Apply'' buttons should be clickable and
+  system allows user to check/uncheck.
+
+  2. System should show the Auditor List based on the filter selection
+
+  3. ''Reset'' button should be clickable and system should resets the filter'
+id: AL_TC_003
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Click 'Sort&filter' button
+- Click checkboxes from Status and Auditor
+- Click 'Apply' button
+- Repeat step 1
+- Click 'Reset' button
+tags: []
+title: Test case AL_TC_003
+---
+automation_status: pending
+category: ''
+expected_result: '1. Navigate to Audit module
+
+  2.  System should display the list of created audits in the Table format'
+id: AL_TC_004
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Navigate to Audit module
+tags: []
+title: Test case AL_TC_004
+---
+automation_status: pending
+category: ''
+expected_result: 1. Displayed audits row should be clickable and if user clicks on
+  the audit, System should takes the user to the dashboard
+id: AL_TC_005
+module: audit_module
+preconditions: 1. User must have access to the Audit module.
+priority: medium
+steps:
+- Navigate to Audit module
+- Click any audit row
+tags: []
+title: Test case AL_TC_005
+---
+automation_status: pending
+category: ''
+expected_result: '1. The ''Export'' button must be clickable.
+
+  2. Upon clicking, an Export popup window must be displayed to the user.'
+id: AD_TC_001
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Click the 'Export' button.
+- Verify the Export popup window is displayed.
+tags: []
+title: Test case AD_TC_001
+---
+automation_status: pending
+category: ''
+expected_result: '1. The ''Include Documents'' toggle must switch between ON and OFF
+  states on each click.
+
+  2. The ''Category'' dropdown must display a list of available categories and allow
+  the user to select one.
+
+  3. The ''Date Range'' picker must allow the user to select a valid start and end
+  date.
+
+  4. The ''Assets'' dropdown must display available assets and allow single or multiple
+  selection.
+
+  5. The ''Email Recipients'' dropdown must display available recipients and allow
+  single or multiple selection.
+
+  6. Clicking ''Export'' inside the popup must trigger the export process with the
+  selected configuration and notify the user of success (e.g. via a confirmation message
+  or email dispatch).
+
+  7. Clicking ''Cancel'' must close the Export popup without performing any export
+  action.'
+id: AD_TC_002
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.
+
+  3. The Export popup must be accessible (refer AD_TC_001).
+
+  4. At least one category, asset, and email recipient must be available in the system.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row to open its details.
+- Click the 'Export' button — the Export popup window must open.
+- Click the 'Include Documents' toggle to enable it; verify it turns ON.
+- Click the toggle again to disable it; verify it turns OFF.
+- Click the 'Category' dropdown and select a category from the list.
+- Select a date range using the 'Date Range' picker.
+- Click the 'Assets' dropdown and select one or more assets.
+- Click the 'Email Recipients' dropdown and select one or more recipients.
+- Click the 'Export' button inside the popup and verify the export is triggered.
+- Repeat steps 3–4 to reopen the popup, then click 'Cancel' and verify the popup closes
+  without exporting.
+tags: []
+title: Test case AD_TC_002
+---
+automation_status: pending
+category: ''
+expected_result: '1. All values displayed in each visual must exactly match the respective
+  quarterly values configured in the Environment module.
+
+  2. No mismatch, rounding error, or data discrepancy must be present between the
+  visual and the source data.'
+id: AD_TC_003
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Observe the Values
+tags: []
+title: Test case AD_TC_003
+---
+automation_status: pending
+category: ''
+expected_result: '1. The ''Export PNG'', ''Export CSV'', and ''Fullscreen'' buttons
+  must be visible and available on each visual.
+
+  2. Clicking ''Export PNG'' must download the visual as a valid PNG image file.
+
+  3. Clicking ''Export CSV'' must download the displayed data as a valid CSV file.
+
+  4. Both exported files must contain accurate data matching what is displayed in
+  the visual.
+
+  5. Clicking ''Fullscreen'' must expand the visual to full-screen view within the
+  application.'
+id: AD_TC_004
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Observe the all Visuals
+tags: []
+title: Test case AD_TC_004
+---
+automation_status: pending
+category: ''
+expected_result: '1. GHG Calcumation Methodology button should be clickable and it
+  should display detailed Calculation Methodology for Scope 1,2,3
+
+  2. Export CSV button shoul be visible and clickable. If user clicks, CSV file should
+  be downloaded with all calculation methodology details'
+id: AD_TC_005
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Click GHG Calculation Methodology button.
+- Click Export CSV
+tags: []
+title: Test case AD_TC_005
+---
+automation_status: pending
+category: ''
+expected_result: '1. View all link should be clickable
+
+  2. System should redirect the user to Issue tracker tab'
+id: AD_TC_006
+module: audit_module
+preconditions: '1. User must have access to the Audit module.
+
+  2. At least one audit must exist in the Audit list.'
+priority: medium
+steps:
+- Log in to the application.
+- Click on the 'Audit' module from the navigation menu.
+- Click on any audit row from the Audit list to open its details.
+- Under Resect Open Issues section, click "View all" link
+tags: []
+title: Test case AD_TC_006
+---

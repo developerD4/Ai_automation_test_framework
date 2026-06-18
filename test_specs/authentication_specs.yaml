@@ -1,0 +1,135 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Module: Authentication
+# Rationalization category legend:
+#   required         — mandated compliance/security check; must run every release
+#   important        — high-revenue / high-risk user journey; top ROI to automate
+#   industry-standard— baseline QA hygiene (accessibility, security headers, etc.)
+#   useful           — adds confidence but not tied to revenue or compliance
+#   manual-only      — requires subjective human judgment; cannot be automated
+#   hybrid           — has automatable steps but a human checkpoint is required
+#   retired          — redundant or no longer relevant; candidate for deletion
+# ─────────────────────────────────────────────────────────────────────────────
+
+id: TC001
+title: "Successful login with valid credentials"
+category: required
+module: authentication
+priority: critical
+description: >
+  Verify that a user with valid credentials can log in and reach the
+  application dashboard. The environment heading (h3) must be visible
+  and non-empty after login. This is a required check because authentication
+  is both a security boundary and the entry point to every other journey.
+preconditions:
+  - Application is reachable at BASE_URL
+  - Valid credentials are set in .env (LOGIN_USERNAME, LOGIN_PASSWORD)
+steps:
+  - action: navigate
+    target: BASE_URL
+  - action: fill
+    locator: "#email"
+    value: LOGIN_USERNAME
+  - action: fill
+    locator: "#pswrd"
+    value: LOGIN_PASSWORD
+  - action: click
+    locator: "button[type='submit']"
+  - action: assert_visible
+    locator: "h3"
+expected_result: "h3 heading is visible and non-empty; URL is no longer the login page"
+automation_status: automated
+page_objects:
+  - LoginPage
+fixtures:
+  - login_page
+  - logout_page
+tags:
+  - smoke
+  - regression
+  - authentication
+  - security
+allure:
+  severity: critical
+  story: User authentication
+
+---
+
+id: TC002
+title: "Login followed by successful logout"
+category: required
+module: authentication
+priority: critical
+description: >
+  Verify the full login → logout cycle. After logout the user must be
+  returned to the login screen with the submit button visible.
+  Required because session termination is a security control.
+preconditions:
+  - TC001 must pass (login works)
+steps:
+  - action: login
+    value: valid_credentials
+  - action: click
+    target: "profile menu"
+  - action: click
+    target: "logout button"
+  - action: click
+    target: "logout confirmation button"
+  - action: assert_visible
+    locator: "button[type='submit']"
+expected_result: "Login page submit button is visible; user is fully signed out"
+automation_status: automated
+page_objects:
+  - LoginPage
+  - LogoutPage
+fixtures:
+  - login_page
+  - logout_page
+tags:
+  - smoke
+  - regression
+  - authentication
+  - security
+allure:
+  severity: critical
+  story: User authentication
+
+---
+
+id: TC003
+title: "Invalid credentials show appropriate error"
+category: important
+module: authentication
+priority: high
+description: >
+  Verify that entering wrong credentials does not grant access.
+  A toast/error message should appear and the user must remain on
+  the login page. Prevents credential-bypass regressions.
+preconditions:
+  - Invalid credentials are set in .env (LOGIN_USERNAME_INVALID, LOGIN_PASSWORD_INVALID)
+steps:
+  - action: navigate
+    target: BASE_URL
+  - action: fill
+    locator: "#email"
+    value: LOGIN_USERNAME_INVALID
+  - action: fill
+    locator: "#pswrd"
+    value: LOGIN_PASSWORD_INVALID
+  - action: click
+    locator: "button[type='submit']"
+  - action: assert_visible
+    locator: "hot-toast"
+expected_result: "Error toast is visible; dashboard heading is NOT present; URL remains login page"
+automation_status: automated
+page_objects:
+  - LoginPage
+fixtures:
+  - login_page
+tags:
+  - regression
+  - authentication
+  - security
+  - negative
+allure:
+  severity: critical
+  story: User authentication

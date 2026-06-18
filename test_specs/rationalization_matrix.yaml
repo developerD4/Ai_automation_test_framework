@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# TEST CASE RATIONALIZATION MATRIX
+# Onlygood ESG Automation Framework
+#
+# Purpose: Living document capturing the classification decision for every
+# test area. Re-evaluate when:
+#   - Business priorities shift
+#   - New modules are added
+#   - A category "never fails and has no defect history" → may be retired
+#   - Regulatory requirements change
+#
+# Last reviewed: 2026-06-17
+# Owner: QA Platform team
+# ─────────────────────────────────────────────────────────────────────────────
+
+modules:
+  authentication:
+    test_count: 3
+    categories:
+      required:
+        count: 2
+        rationale: >
+          Login and logout are security controls. A regression here blocks every
+          other user journey. Must run on every CI pipeline trigger.
+        specs: [TC001, TC002]
+      important:
+        count: 1
+        rationale: >
+          Invalid-credential rejection prevents auth bypass. High security risk,
+          deterministic outcome — strong automation ROI.
+        specs: [TC003]
+
+  emission_data:
+    test_count: 5
+    categories:
+      important:
+        count: 3
+        rationale: >
+          Data entry and formula validation are the core product value. Errors
+          here corrupt regulatory reporting submissions. Deterministic outcomes
+          make automation straightforward.
+        specs: [TC004, TC005, TC006]
+      useful:
+        count: 1
+        rationale: >
+          Duplicate-dialog handling is an edge case. Not on the revenue-critical
+          path but worth covering once the core suite is automated.
+        specs: [TC007]
+      manual_only:
+        count: 1
+        rationale: >
+          Visual layout review requires subjective human judgment. Cannot be
+          reduced to a deterministic assertion until Applitools/Percy is deployed
+          (Phase 5 of the roadmap).
+        specs: [TC008]
+
+automation_coverage_goal:
+  required_automated_pct: 100
+  important_automated_pct: 100
+  industry_standard_automated_pct: 80
+  useful_automated_pct: 60
+  current_required_automated_pct: 100   # TC001, TC002 automated
+  current_important_automated_pct: 100  # TC003-TC006 automated
+  current_useful_automated_pct: 100     # TC007 automated
+  current_manual_only_pct: 0            # TC008 — correct, stays manual
+
+notes:
+  - "TC008 will be reclassified to 'industry-standard' when Applitools/Percy is active (Phase 5)"
+  - "Re-run rationalization review after each major product release"
+  - "Tests with zero defect history over 3+ releases → review for 'retired' candidacy"

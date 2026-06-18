@@ -1,0 +1,158 @@
+automation_status: pending
+category: ''
+expected_result: Validation messages should be displayed for mandatory fields.
+id: AUC_TC_012
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Leave required fields empty and click Raise Issue.
+tags: []
+title: Test case AUC_TC_012
+---
+automation_status: pending
+category: ''
+expected_result: Issue Type, Entity/Plant and Category should be selected by default
+  and unchangable
+id: AUC_TC_013
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Issue Type, Entity/Plant and Category
+tags: []
+title: Test case AUC_TC_013
+---
+automation_status: pending
+category: ''
+expected_result: Field should accept valid input and restrict values exceeding limit.
+id: AUC_TC_014
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Enter valid and invalid values.
+tags: []
+title: Test case AUC_TC_014
+---
+automation_status: pending
+category: ''
+expected_result: Selected severity should be displayed successfully.
+id: AUC_TC_015
+module: auditor_coverage_raise_issue
+preconditions: Severity values exist.
+priority: medium
+steps:
+- Select severity value.
+tags: []
+title: Test case AUC_TC_015
+---
+automation_status: pending
+category: ''
+expected_result: Selected owner should be displayed correctly.
+id: AUC_TC_016
+module: auditor_coverage_raise_issue
+preconditions: Owner list exists.
+priority: medium
+steps:
+- Select owner from dropdown.
+tags: []
+title: Test case AUC_TC_016
+---
+automation_status: pending
+category: ''
+expected_result: Selected date should be displayed successfully.
+id: AUC_TC_017
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Select date using calendar control.
+tags: []
+title: Test case AUC_TC_017
+---
+automation_status: pending
+category: ''
+expected_result: File should upload successfully.
+id: AUC_TC_018
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Upload supported file.
+tags: []
+title: Test case AUC_TC_018
+---
+automation_status: pending
+category: ''
+expected_result: System should display appropriate validation message.
+id: AUC_TC_019
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Upload unsupported file.
+tags: []
+title: Test case AUC_TC_019
+---
+automation_status: pending
+category: ''
+expected_result: Raise Issue button should remain disabled.
+id: AUC_TC_020
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Fill only partial information.
+tags: []
+title: Test case AUC_TC_020
+---
+automation_status: pending
+category: ''
+expected_result: Issue should be created successfully and reflected in the system.
+id: AUC_TC_021
+module: auditor_coverage_raise_issue
+preconditions: Mandatory fields are filled.
+priority: medium
+steps:
+- Enter all required details and click Raise Issue.
+tags: []
+title: Test case AUC_TC_021
+---
+automation_status: pending
+category: ''
+expected_result: Popup should close without saving changes.
+id: AUC_TC_022
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Click Cancel button.
+tags: []
+title: Test case AUC_TC_022
+---
+automation_status: pending
+category: ''
+expected_result: Popup should close successfully.
+id: AUC_TC_023
+module: auditor_coverage_raise_issue
+preconditions: Raise Issue popup is open.
+priority: medium
+steps:
+- Click Close icon.
+tags: []
+title: Test case AUC_TC_023
+---
+automation_status: pending
+category: ''
+expected_result: Appropriate error message should be displayed without application
+  crash.
+id: AUC_TC_024
+module: auditor_coverage_raise_issue
+preconditions: Application is accessible.
+priority: medium
+steps:
+- Submit issue during backend failure.
+tags: []
+title: Test case AUC_TC_024
+---

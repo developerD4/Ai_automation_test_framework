@@ -1,0 +1,107 @@
+duplicate_pairs:
+- - AU_TC_002
+  - AU_TC_003
+  - 0.9473
+- - AU_TC_020
+  - AL_TC_003
+  - 0.9649
+- - ACL_TC_007
+  - ACL_TC_009
+  - 0.9283
+- - ACL_TC_008
+  - ACL_TC_009
+  - 0.921
+- - ACL_TC_008
+  - ACL_TC_010
+  - 0.9223
+- - ACL_TC_008
+  - ACL_TC_004
+  - 0.9218
+- - ACL_TC_009
+  - ACL_TC_010
+  - 0.9348
+- - ACL_TC_009
+  - ACL_TC_011
+  - 0.9285
+- - AUC_TC_018
+  - AUC_TC_019
+  - 0.9426
+- - AUI_TC_008
+  - AUI_TC_020
+  - 0.973
+- - AUI_TC_013
+  - AUI_TC_014
+  - 0.9971
+- - AUI_TC_013
+  - AUI_TC_015
+  - 0.9921
+- - AUI_TC_014
+  - AUI_TC_015
+  - 0.9922
+- - CUST_ADD_004
+  - CUST_ADD_006
+  - 0.9864
+- - CUST_ADD_004
+  - CUST_ADD_016
+  - 0.9209
+- - CUST_ADD_005
+  - CUST_ADD_012
+  - 0.9553
+- - CUST_ADD_006
+  - CUST_ADD_016
+  - 0.9334
+- - CUST_ADD_006
+  - CUST_ADD_017
+  - 0.927
+- - CUST_ADD_013
+  - CUST_ADD_016
+  - 0.921
+- - CUST_ADD_016
+  - CUST_ADD_017
+  - 0.9429
+- - CUST_ADD_016
+  - CUST_ADD_018
+  - 0.9282
+- - SC1_BIO_05
+  - SC1_BIO_06
+  - 0.964
+- - SC1_BIO_05
+  - SC1_BIO_07
+  - 0.9503
+- - SC1_BIO_06
+  - SC1_BIO_07
+  - 0.9516
+- - SC1_BIO_08
+  - SC1_BIO_09
+  - 0.9519
+manual_only_ids:
+- AU_TC_005
+- AD_TC_003
+- AD_TC_004
+- TC008
+- SC1_BIO_03
+- SC1_BIO_13
+removed_ids:
+- ACL_TC_004
+- ACL_TC_010
+- CUST_ADD_012
+- AU_TC_003
+- CUST_ADD_006
+- ACL_TC_009
+- SC1_BIO_09
+- AUI_TC_015
+- SC1_BIO_07
+- AUI_TC_014
+- SC1_BIO_06
+- AL_TC_003
+- AUC_TC_019
+- CUST_ADD_016
+- AUI_TC_020
+retired_ids: []
+summary:
+  automatable: 158
+  duplicate_pairs: 25
+  manual_only: 6
+  removed_duplicates: 15
+  retired: 0
+  total_input: 179
